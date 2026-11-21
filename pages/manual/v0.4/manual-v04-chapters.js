@@ -631,56 +631,33 @@ const chapters = [
     group: "Airfoil Designer",
     id: "airfoil-references",
     title: "References",
-    edit_date: "11.11.2026",
+    edit_date: "21.11.2026",
     body: `
-      <!-- Airfoil Designer Section -->
-      <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
-
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
-        </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="message-stripe"></div>
-    </div>
-
-      <p>It is possible to load a background reference contorus in the Airfoil Designer Module. 
-      Such airfoil will appear behind the currently designed airfoil and can guide the user to modify the parameters in the way to resamble it's shape or compare one to another.
+      <p>Daedalus allows to load an airfoil from an external source and to display it in the background in the Airfoil Designer Module as a reference. 
+      Such airfoil will appear behind the displayed airfoil and can guide the user to modify the parameters in the way to resamble it's shape or compare one to another.
       Reference airfoil will not be a part of export or will not be saved in the project therefore on restart repeated import is required.</p>
+
       <h2>Importing the references</h2>
       <p>It is possible to load as a reference following airfoil format:</p>
       <ul>
-        <li><strong>XY-point</strong> - a point cloud/XY points/selig format is a well known format for airfoil shape storage. Download it from any databes and load to the Daedalus as reference.</li>
-        <li><strong>Daedalus v0.3 .arf</strong> - a save format form previous version Daedalus program. Since airfoil definition has changed and load-up from old format file may be corrupted it is possible to check imported geometery with reference. (Reference is loaded and rendered with old algorythm to ensure the same shape)</li>
-        <li><strong>Daedalus v0.4 .arf.ddls</strong> - any airfoil saved standalone can be imported as reference.</li>
+        <li><strong>XY-point</strong> - a point cloud/XY points/selig format is a well known format for airfoil shape storage. Download it from any databes and load to the Daedalus as reference. This reference has <b>grey</b> solid edges</li>
+        <li><strong>Daedalus v0.3 .arf</strong> - a save format form previous version Daedalus program. Since airfoil definition has changed and load-up from old format file may be corrupted it is possible to check imported geometery with reference. This reference is displayed with <b>standard-color</b> dashed edges. (Reference is loaded and rendered with old algorythm to ensure the same shape).</li>
+        <li><strong>Daedalus v0.4 .arf.ddls</strong> - any airfoil saved standalone can be imported as reference. This reference is displayed with <b>standard-color</b> dashed edges.</li>
       </ul>
+      <p>Use <i>Add reference</i> function in <i>Reference Menu</i> or press <button>+</button> in <i>Reference Widget</i>. A dialog opens asking to specify an airfoil to load as a reference.
+      Select and Confirm to add a Reference. Loaded reference will appear in the list and in reference menu.</p>
+      <p>Use checkbox next to reference name and type to enable-disable reference display in the viewport.</p>
+
       <h2>Removing references</h2>
+      <p>Use <i>Manage reference</i> function in <i>Reference Menu</i> or directly the <i>Reference Widget</i>. 
+      Select at least one airfoil in the list and than press <button>-</button> to remove the references.</p>
+
       <h2>Editing references</h2>
+      <p>Editing is only possible for references defined as <strong>XY-point</strong>.</p>
+      <p>Select an airfoil from the list. Press <button>Edit</button> button. 
+      A pop-up dialog appreas and asks for the scaling factor of a reference airfoil. 
+      Confirm the input value and an airfoil will be scaled automaticaly  in the viewport. 
+      Last scaling factor is remembered.</p>
       `
   },
   {
