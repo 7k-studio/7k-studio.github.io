@@ -46,6 +46,32 @@ input:focus-visible, select:focus-visible {
   outline-offset: 3px;
 }
 
+table {
+  border: 1px solid var(--muted);
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table th {
+  background: var(--highlight);
+  font-weight: 700;
+}
+
+table tbody tr:nth-child(even) {
+  background: var(--white);
+}
+
+table caption {
+  font-style: italic;
+  text-align: left;
+}
+
+table th,
+table td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+}
+
 [hidden] { display: none !important; }
 
 .skip-link {

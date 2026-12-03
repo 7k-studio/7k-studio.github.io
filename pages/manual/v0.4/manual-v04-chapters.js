@@ -318,7 +318,6 @@ const chapters = [
       <div class="message-stripe"></div>
     </div>
 
-
     <p>Daealus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continutity between the establishing curves.</p>
 
     <p>Each airfoil is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>. 
@@ -455,7 +454,7 @@ const chapters = [
     <h2>Attributes</h2>
     <p><i>Attributes do not hold any numerical value but rather a specific setting, key-word, or they point to specific object.</i></p>
     <p>An airfoil object itself does not have an attributes but the individual splines do have <b>1 attribute</b>:</p>
-    <table style="width: stretch;">
+    <table>
       <caption>List of attributes</caption>
       <thead>
         <tr>
@@ -477,7 +476,7 @@ const chapters = [
     <p><i>Parameters store the numerical values (intigers or float).</i></p>
     <p>An airfoil object itself does not have an attributes but the individual splines do have <b>1 attribute</b>:</p>
     <table style="width: stretch;">
-      <caption style="font-style: italic; text-align: left;">List of airfoil parameters</caption>
+      <caption>List of airfoil parameters</caption>
       <thead>
         <tr>
           <th>Parameter</th>
@@ -521,8 +520,8 @@ const chapters = [
     </table>
 
     <p>An airfoil object itself does not have an attributes but the individual splines do have <b>1 attribute</b>:</p>
-    <table style="width: stretch;">
-      <caption style="font-style: italic; text-align: left;">List of detailed curve parameters</caption>
+    <table>
+      <caption>List of detailed curve parameters</caption>
       <thead>
         <tr>
           <th>Parameter</th>
@@ -559,11 +558,11 @@ const chapters = [
       </tbody>
     </table>
 
-    <h2>Statistics</h2>
+    <h2 id="AirfoilStats" >Statistics</h2>
     <p><i>Statistics store the numerical values (intigers or float).</i></p>
     <p>An airfoil object has been equipped with <b>5 statistics</b> that can be follow through the airfoil creation.</p>
-    <table style="width: stretch;">
-      <caption style="font-style: italic; text-align: left;">List of statistics</caption>
+    <table>
+      <caption>List of statistics</caption>
       <thead>
         <tr>
           <th>Statistic</th>
@@ -664,128 +663,161 @@ const chapters = [
     group: "Airfoil Designer",
     id: "airfoil-widgets",
     title: "Widgets overview",
-    edit_date: "7.11.2026",
+    edit_date: "03.12.2026",
     body: `
-      <!-- Airfoil Designer Section -->
-      <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
-
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
-        </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="message-stripe"></div>
-    </div>
-      <p></p>
+      <p>Airfoil Designer is eqipped with a set of widgets to help navigate and speed up the workflow. Instead of common widgets several widgets have been designed solely for AD.</p>
 
       <h2 id="ADMenuBar">Menu Bar overview</h2>
 
       <h3>File menu</h3>
-      <p>See the <a href="#manual/program-overview/FileMenu">File menu details</a></p>
+      <p>See the <a href="#manual/program-common-widgets/FileMenu">File menu details</a></p>
           
       <h3>Edit menu</h3>
       <p>Allows user to interact with Airfoil Designer. Contains basic functinality required to create, recreate, modify, reload airfoils</p>
       <ul>
-          <li><b>Create:</b> Add a new airfoil to your project.</li>
-          <li><b>Append:</b> Import an airfoil from a file.</li>
-          <li><b>Delete:</b> Remove the selected airfoil.</li>
-          <li><b>Save:</b> Save the selected airfoil to a file.</li>
-          <li><b>Export:</b> Export the airfoil as a DXF file.</li>
+          <li><b>Add Airfoil:</b> Add a new airfoil to your project.</li>
+          <li><b>Duplicate Airfoil:</b> Select an airfoil than create it's duplicate.</li>
+          <li><b>Append Airfoil:</b> Import an airfoil from a '.arf.ddls' file.</li>
+          <li><b>Delete Airfoil:</b> Remove the selected airfoil.</li>
+          <li><b>Save Airfoil:</b> Save the selected airfoil to a standalone '.arf.ddls' file.</li>
+          <li><b>Export Airfoil:</b> Export the selected airfoil to a DXF format.</li>
           <li><b>Flip Airfoil:</b> Flip the selected airfoil horizontally.</li>
-          <li><b>Rename:</b> Change the name of the selected airfoil.</li>
-          <li><b>Fit2Reference:</b> Fit the airfoil to a reference (beta feature).</li>
+          <li><b>Rename Airfoil:</b> Change the name of the selected airfoil. In case of conflict unique name will be assigend.</li>
+          <li><b>Fit to Reference:</b> Fit the airfoil to a reference. <a href="#manual/airfoil-fit2ref">Learn more</a></li>
       </ul>
 
       <h3 id="ADReferenceMenu">Reference menu</h3>
-      <p>Allows user to interact with Airfoil Designer. Contains basic functinality required to create, recreate, modify, reload airfoils</p>
+      <p>Allows user to interact with References in the Airfoil Designer's background. Contains basic functinality required to add, manage and edit reference airfoils. <a href="#manual/airfoil-reference">Learn more about references</a>:</p>
       <ul>
-          <li><b>Create:</b> Add a new airfoil to your project.</li>
-          <li><b>Append:</b> Import an airfoil from a file.</li>
-          <li><b>Delete:</b> Remove the selected airfoil.</li>
-          <li><b>Save:</b> Save the selected airfoil to a file.</li>
-          <li><b>Export:</b> Export the airfoil as a DXF file.</li>
-          <li><b>Flip Airfoil:</b> Flip the selected airfoil horizontally.</li>
-          <li><b>Rename:</b> Change the name of the selected airfoil.</li>
-          <li><b>Fit2Reference:</b> Fit the airfoil to a reference (beta feature).</li>
+          <li><b>Add Reference:</b> Add a new reference airfoils to your project.</li>
+          <li><b>Manage Reference:</b> References can be deleted or edited.</li>
+          <li><b>Reference instances:</b> Below the two mentioned functions a list of currently avaiable references is populated. Select or deseselect references here to show or hide them in viewport.</li>
       </ul>
 
       <h3>View menu</h3>
-      <p>Allows user to add elements to be displayed</p>
+      <p>Allows user to control the viewport</p>
       <ul>
-        <li><b>Show Reference:</b> Chooses a reference airfoil and makes it visible in viewport (works for selig format airfoils (.txt) and for ddls-parametric (.arf))</li>
+        <li><b>Fit View:</b> resets the view. Selected airfoil will appear in the center of the screen.</li>
       </ul>
 
-      <h3>Program menu</h3>
-      See the <a href="#manual/program-overview/ProgramMenu">Program menu details</a>.
+      <h3>Window menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/WindowMenu">Window menu details</a>.</p>
 
+      <h3>Module menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ModuleMenu">Module menu details</a>.</p>
+
+      <h3>Program menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ProgramMenu">Program menu details</a>.</p>
         
       <h2 id="ADViewport">Viewport overview</h2>
-      <p>Airfoil Designer is equiped with OpenGL 2D viewport. To navigate in viewport drag around holding Left Mouse Button (LMB), use mouse wheel to zoom in and out.</p>
+      <p>Airfoil Designer is equiped with OpenGL 2D viewport. It is partially interactive and is mostly used to display the geometry being created andd it's references.</p>
+      <h3>Navigation</h3>
+      <table style="width: stretch;">
+        <caption>List of navigation options in 2D viewport</caption>
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Key</th>
+            <th>Trigger</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Translate</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Press&Hold</td>
+          </tr>
+          <tr>
+            <td>Zoom in/out</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Scroll up/down</td>
+          </tr>
+          <tr>
+            <td>Zoom in/out</td>
+            <td>Middle Mouse Button (MMB) + Shift</td>
+            <td>Press&Hold</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <h3>Elements</h3>
       <ul>
-          <li><b>Grid:</b> displays a net to visualize a dimensions and help to navigate</li>
-          <li><b>Ruler:</b> shows a dimensions that grid represents, at the same time show a project unit</li>
-          <li><b>Control points:</b> visualize a point which defines a spline, each color represents different spline CP</li>
-          <li><b>Construction:</b> show a connection between control points</li>
-          <li><b>Wireframe:</b> show a spline shape created from control points</li>
-        </ul>
-      <img src="v0.4/assets/AirfoilDesigner/AD_Viewport.jpg" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/>
+        <li><b>Wireframe:</b> shows a shape of an airfoil. Consists of four splines created from control points</li>
+        <li><b>Control points:</b> visualization of points defining splines, each color represents different spline Control Point.</li>
+        <li><b>Construction:</b> shows a connection between control points</li>
+        <li><b>Grid:</b> displays a net in the background to help visualize dimensions and to navigate</li>
+        <li><b>Ruler:</b> shows a dimensions that grid represents, at the same time show a project unit</li>    
+      </ul>
+      <img src="v0.4/assets/AirfoilDesigner/AD_Viewport.png" alt="Airfoil Designer Elements" style="width: 100%;"/>
         
       <h2 id="ADArfTree">Airfoil Tree overview</h2>
-      <p>Airfoil tree widget display all the airfoils in current project. To perform some operations (e.g. delete an airfoil, fit2reference or flip) it is neccessary to select one airfoil in the widget. 
-      <br><strong>It is possible to have several airfoils under the same name</strong>
+      <p>Airfoil tree widget is essential element of Airfoil Designer workflow. 
+      It's primary function is to display all the airfoils in current project. 
+      Secondary, it is neccessary to select an airfoil in the widget to perform some operations (e.g. delete an airfoil, fit2reference or flip).
       </p>
+      <p>Since v0.4 airfoils must have unique names as it is main link between objects.</p>
+      <p>Airfoils in Daedalus are created using 4 splines which are represented in a list below main airfoil. 
+      Although selecting any child of parent airfoil can influence other widgets and actions, program always remembers the main airfoil.
+      Airfoil Tree shows following informations</p>
       <ul>
-          <li><b>Name:</b> show a airfoil name for representation</li>
+          <li><b>Name:</b> shows names of airfoils in the project</li>
+          <li><b>Elements:</b> shown after expanding the list. They link to each spline creating an airfoil.</li>
+          <li><b>Type:</b> is strongly connected to the splines. It tells what type of continuity between edges (or how many control points define the spline anchors)</li>
           <li><b>Last modification:</b> shows a last modification date</li>
           <li><b>Creation Date:</b> shows a date of airfoil creation</li>
-          <li><b>Description:</b> show a description atttached to airfoil</li>
         </ul>
-      <img src="v0.4/assets/AirfoilDesigner/AD_Storage.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/>
+      <img src="v0.4/assets/AirfoilDesigner/AD_AirfoilTree.png" alt="Airfoil Designer Elements" style="height: 30vh; max-width: 100%;"/>
         
 
       <h2 id="ADParamTab">Parameter Table overview</h2>
 
-      <p> Parameter table widget shows parameters of a selected in Airfoil storage overview airfoil. Table is divided into 4 columns:
+      <p> Parameter table widget shows parameters of a selected airfoil. Table is divided into 4 columns:
         <ul>
         <li><strong>Parameter:</strong> name of the parameter</li>
         <li><strong>Value:</strong> modifiable value of the parameter. To change the value use arrows or input new value in the input box. If value is incorrect parameter will go back to last know value.</li>
         <li><strong>Nominal:</strong> shows the parameter value before change</li>
         <li><strong>Unit:</strong> shows a unit of the parameter</li>
       </ul>
-      Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
-      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:
+      <p>Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
+      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</p>
       <ul>
         <li><strong>LMB:</strong> 0.1</li>
         <li><strong>LMB+Shift:</strong> 1.0</li>
         <li><strong>LMB+Ctrl:</strong> 0.01</li>
       </ul>
       </p>
-      <img src="v0.4/assets/AirfoilDesigner/AD_ParamTable.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/><br>`
+      <img src="v0.4/assets/AirfoilDesigner/AD_ParamTable.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/><br>
+
+      <h2 id="ADParamTab">Statistics Table overview</h2>
+
+      <p>Statistics table widget shows statistics of selected airfoil. Table is divided into 4 columns:
+        <ul>
+        <li><strong>Statistic:</strong> name of the statistics</li>
+        <li><strong>Value:</strong> shows the calculated value.</li>
+        <li><strong>Nominal:</strong> shows the value before changes</li>
+        <li><strong>Unit:</strong> shows a unit of the displayed statistic</li>
+      </ul>
+      <p>More details about displayed values can be found here: <a href="#manual/airfoil-geometry/AirfoilStats">Airfoil Statistics</a></p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_StatisticsTable.png" alt="Airfoil Designer Elements" style="height: 25vh; max-height: 400px;"/><br>
+
+      <h2 id="ADParamTab">Reference Widget overview</h2>
+
+      <p> Reference Widget widget allows to manage references in the project. It consists of:
+      <ul>
+        <li><strong>List:</strong> with 4 columns:
+          <ul>
+            <li><b>Name:</b> name of the reference</li>
+            <li><b>Format:</b> format of the reference e.g. XY_points or DDLS</li>
+            <li><b>Visible:</b> inside this colum a checkbox appears. On check an airfoil is diplayed in viewport, uncheck to hide.</li>
+          </ul></li>
+        <li><button>+</button> button to add new reference.</li>
+        <li><button>-</button> button to remove selected references. Works for multi-select.</li>
+        <li><button>Edit</button> button to scale the XY-point references.</li>
+      </ul>
+      <p>More details about references can be found here: <a href="#manual/airfoil-references">Airfoil References</a></p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_ReferenceWidget.png" alt="Airfoil Designer Elements" style="height: 20vh; max-height: 400px;"/><br>
+      
+      `
   },
   {
     group: "Airfoil Designer",
