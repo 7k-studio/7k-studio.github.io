@@ -223,6 +223,41 @@ const chapters = [
     title: "Airfoil Designer overview",
     edit_date: "05.12.2026",
     body: `
+      <div class="message-card" purpose="warning" style="display: none;">
+        <div class="message-stripe"></div>
+
+        <div class="message-content">
+          <div class="message-icon">
+            <span>⚠</span>
+          </div>
+
+          <div class="message-main">
+            <div class="message-heading">
+              <span class="message-label">DEVELOPMENT NOTICE</span>
+
+              <span class="message-status">
+                <span class="message-dot"></span>
+                WORK IN PROGRESS
+              </span>
+            </div>
+
+            <h3>This article is under development</h3>
+
+            <p>
+              This article is currently being developed and refined.
+              Some descriptions may be incomplete or subject to change.
+            </p>
+
+            <div class="message-footer">
+              <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
+              <span class="message-meta">STATUS: IN DEVELOPMENT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="message-stripe"></div>
+      </div>
+
       <p>
         Airfoil designer module allows user to design, modify and export airfoils using control points and geometry tools. <br>
         Airfoils are defined as 4 splines, each for:
@@ -251,43 +286,8 @@ const chapters = [
     group: "Airfoil Designer",
     id: "airfoil-geometry",
     title: "Airfoils geometry",
-    edit_date: "15.11.2026",
+    edit_date: "06.12.2026",
     body: `
-    
-    <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
-
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
-        </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="message-stripe"></div>
-    </div>
 
     <p>Daedalus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continuity between the establishing curves.</p>
 
@@ -300,6 +300,7 @@ const chapters = [
       <li>Trailing Edge</li>
     </ul>
     <p>is created with a possibility to preserve G1 or G2 continuity between the splines.</p>
+    <p>The outcome of the airfoil creation is spline based, CAD ready airfoil, which can be controlled via set of <i><b>statistics</b></i>.</p>
 
     <h2>Operations on Airfoils</h2>
     <p>Airfoil Designer module is equipped with certain set of functions to manage the airfoils.</p>
@@ -444,8 +445,8 @@ const chapters = [
     </table>
 
     <h2>Parameters</h2>
-    <p><i>Parameters store the numerical values (intigers or float).</i></p>
-    <p>An airfoil object itself does not have an attributes but the individual splines do have <b>1 attribute</b>:</p>
+    <p><i>Parameters store the numerical values (integers or float).</i></p>
+    <p>An airfoil object stores the parameters defining the overall shape of the airfoil. It has <b>8 main parameters</b>:</p>
     <table style="width: stretch;">
       <caption>List of airfoil parameters</caption>
       <thead>
@@ -457,40 +458,32 @@ const chapters = [
       <tbody>
         <tr>
           <td>origin X</td>
-          <td></td>
+          <td>A shift of all control points in the World-Coordinate-System X direction</td>
         </tr>
         <tr>
           <td>origin Y</td>
-          <td></td>
+          <td>A shift of all control points in the World-Coordinate-System Y direction</td>
         </tr>
         <tr>
           <td>stretch</td>
-          <td></td>
+          <td>A distance between the Leading and Trailing Edge anchor points, responsible for airfoil length</td>
         </tr>
         <tr>
           <td>incline</td>
-          <td></td>
+          <td>An angle between the Leading and Trailing Edge anchor points, responsible for airfoil stagger</td>
         </tr>
         <tr>
-          <td>LE thickness</td>
-          <td></td>
+          <td>LE/TE thickness</td>
+          <td>A distance between anchor points of Leading or Trailing Edge</td>
         </tr>
         <tr>
-          <td>LE angle</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>TE thickness</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>TE angle</td>
-          <td></td>
+          <td>LE/TE angle</td>
+          <td>An angle of Leading or Trailing Edge anchor points inclination, increases airfoil's chamber</td>
         </tr>
       </tbody>
     </table>
 
-    <p>An airfoil object itself does not have an attributes but the individual splines do have <b>1 attribute</b>:</p>
+    <p>Individual splines can be further refined with detailed set of parameters. Each spline has <b>6 additional parameters</b>:</p>
     <table>
       <caption>List of detailed curve parameters</caption>
       <thead>
@@ -506,25 +499,25 @@ const chapters = [
           <td>wedge</td>
           <td>ps/ss</td>
           <td>fwd/rwd</td>
-          <td></td>
+          <td>an angle between tangency control point and the anchor point, 0 means perpendicular relation, increasing/decreasing the wedge would make an airfoil progressively thicker/thinner</td>
         </tr>
         <tr>
           <td>ps/ss tan</td>
           <td>ps/ss</td>
           <td>fwd/rwd</td>
-          <td></td>
+          <td>defines a distance from the anchor point to second control point responsible for defining the tangency</td>
         </tr>
         <tr>
           <td>ps/ss slope</td>
           <td>ps/ss</td>
           <td>fwd/rwd</td>
-          <td></td>
+          <td>an angle between curvature control point and the tangency point, 0 means inline with tangency point, increasing/decreasing the value changes the curvature flow resulting in local deformations</td>
         </tr>
         <tr>
           <td>ps/ss curv</td>
           <td>ps/ss</td>
           <td>fwd/rwd</td>
-          <td></td>
+          <td>defines a distance from the second point (so called tangency point) to third control point responsible for defining the curvature</td>
         </tr>
       </tbody>
     </table>
@@ -543,23 +536,23 @@ const chapters = [
       <tbody>
         <tr>
           <td>Chord</td>
-          <td></td>
+          <td>Calculated distance between axial furthermost point on the Leading Edge and the furthermost point on the Trailing Edge. Value is calculated as a distance between two point.</td>
         </tr>
         <tr>
           <td>Position LE X</td>
-          <td></td>
+          <td>Position in X direction in the World-Coordinate-System of furthermost point on the Leading Edge</td>
         </tr>
         <tr>
           <td>Position LE Y</td>
-          <td></td>
+          <td>Position in Y direction in the World-Coordinate-System of furthermost point on the Leading Edge</td>
         </tr>
         <tr>
           <td>Position TE X</td>
-          <td></td>
+          <td>Position in X direction in the World-Coordinate-System of furthermost point on the Trailing Edge</td>
         </tr>
         <tr>
           <td>Position TE Y</td>
-          <td></td>
+          <td>Position in Y direction in the World-Coordinate-System of furthermost point on the Trailing Edge</td>
         </tr>
       </tbody>
     </table>
@@ -585,7 +578,7 @@ const chapters = [
     </details>
 
     <details>
-      <summary><b>Available changes</b></summary>
+      <summary><b>Operation changes</b></summary>
       <p>New functions:</p>
       <ul>
         <li><b>Duplicate</b> selected airfoil</li>
