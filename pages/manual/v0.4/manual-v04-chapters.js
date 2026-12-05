@@ -437,8 +437,8 @@ const chapters = [
       </thead>
       <tbody>
         <tr>
-          <td>Type</td>
-          <td>G1, G2</td>
+          <td><b>Type</b></td>
+          <td><b>G1, G2</b></td>
           <td>Specify the continuity between the connecting spline. It increases number of poles creating the spline.</td>
         </tr>
       </tbody>
@@ -457,27 +457,27 @@ const chapters = [
       </thead>
       <tbody>
         <tr>
-          <td>origin X</td>
+          <td><b>origin X</b></td>
           <td>A shift of all control points in the World-Coordinate-System X direction</td>
         </tr>
         <tr>
-          <td>origin Y</td>
+          <td><b>origin Y</b></td>
           <td>A shift of all control points in the World-Coordinate-System Y direction</td>
         </tr>
         <tr>
-          <td>stretch</td>
+          <td><b>stretch</b></td>
           <td>A distance between the Leading and Trailing Edge anchor points, responsible for airfoil length</td>
         </tr>
         <tr>
-          <td>incline</td>
+          <td><b>incline</b></td>
           <td>An angle between the Leading and Trailing Edge anchor points, responsible for airfoil stagger</td>
         </tr>
         <tr>
-          <td>LE/TE thickness</td>
+          <td><b>LE/TE thickness</b></td>
           <td>A distance between anchor points of Leading or Trailing Edge</td>
         </tr>
         <tr>
-          <td>LE/TE angle</td>
+          <td><b>LE/TE angle</b></td>
           <td>An angle of Leading or Trailing Edge anchor points inclination, increases airfoil's chamber</td>
         </tr>
       </tbody>
@@ -489,34 +489,24 @@ const chapters = [
       <thead>
         <tr>
           <th>Parameter</th>
-          <th>LE/TE subscript</th>
-          <th>PS/SS subscript</th>
           <th>Description</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>wedge</td>
-          <td>ps/ss</td>
-          <td>fwd/rwd</td>
+          <td><b>wedge</b><br><small>LE/TE: ps_wedge, ss_wedge <br>PS/SS: fwd_wedge, rwd_wedge</small></td>
           <td>an angle between tangency control point and the anchor point, 0 means perpendicular relation, increasing/decreasing the wedge would make an airfoil progressively thicker/thinner</td>
         </tr>
         <tr>
-          <td>ps/ss tan</td>
-          <td>ps/ss</td>
-          <td>fwd/rwd</td>
+          <td><b>tan</b><br><small>LE/TE: ps_tan, ss_tan <br>PS/SS: fwd_tan, rwd_tan</small></td>
           <td>defines a distance from the anchor point to second control point responsible for defining the tangency</td>
         </tr>
         <tr>
-          <td>ps/ss slope</td>
-          <td>ps/ss</td>
-          <td>fwd/rwd</td>
+          <td><b>slope</b><br><small>LE/TE: ps_slope, ss_slope <br>PS/SS: fwd_slope, rwd_slope</small></td>
           <td>an angle between curvature control point and the tangency point, 0 means inline with tangency point, increasing/decreasing the value changes the curvature flow resulting in local deformations</td>
         </tr>
         <tr>
-          <td>ps/ss curv</td>
-          <td>ps/ss</td>
-          <td>fwd/rwd</td>
+          <td><b>curv</b><br><small>LE/TE: ps_curv, ss_curv <br>PS/SS: fwd_curv, rwd_curv</small></td>
           <td>defines a distance from the second point (so called tangency point) to third control point responsible for defining the curvature</td>
         </tr>
       </tbody>
@@ -535,23 +525,23 @@ const chapters = [
       </thead>
       <tbody>
         <tr>
-          <td>Chord</td>
+          <td><b>Chord</b></td>
           <td>Calculated distance between axial furthermost point on the Leading Edge and the furthermost point on the Trailing Edge. Value is calculated as a distance between two point.</td>
         </tr>
         <tr>
-          <td>Position LE X</td>
+          <td><b>Position LE X</b></td>
           <td>Position in X direction in the World-Coordinate-System of furthermost point on the Leading Edge</td>
         </tr>
         <tr>
-          <td>Position LE Y</td>
+          <td><b>Position LE Y</b></td>
           <td>Position in Y direction in the World-Coordinate-System of furthermost point on the Leading Edge</td>
         </tr>
         <tr>
-          <td>Position TE X</td>
+          <td><b>Position TE X</b></td>
           <td>Position in X direction in the World-Coordinate-System of furthermost point on the Trailing Edge</td>
         </tr>
         <tr>
-          <td>Position TE Y</td>
+          <td><b>Position TE Y</b></td>
           <td>Position in Y direction in the World-Coordinate-System of furthermost point on the Trailing Edge</td>
         </tr>
       </tbody>
