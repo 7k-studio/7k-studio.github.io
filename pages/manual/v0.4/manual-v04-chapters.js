@@ -4,7 +4,7 @@ const chapters = [
     group: "Program",
     id: "program-overview",
     title: "Program overview",
-    edit_date: "2.11.2026",
+    edit_date: "05.12.2026",
     body: `
       <p>
         Welcome to the Daedalus user manual. 
@@ -14,18 +14,18 @@ const chapters = [
       </p>
       <ul>
         <li>Design and modify airfoils with intuitive tools.</li>
-        <li>Paramterize the geometry and provide good fundation for geometry optimization.</li>
-        <li>Create high quaility and fine detail geometries.</li>
+        <li>Parameterize the geometry and provide good foundation for geometry optimization.</li>
+        <li>Create high quality and fine detail geometries.</li>
         <li>Import/export airfoil files in various formats.</li>
       </ul>
       <img src="v0.4/assets/Daedalus/STEP_export.jpg" alt="Wing Workbench" style="width: 100%;"/>
 
       <h2>Daedalus</h2>
       <p>Daedalus consists of two modules: <strong>2D airfoil designer</strong> and <strong>3D wing designer</strong>.
-        Each module is equipped with common and dedicated widgets which store the functions to be executed on the geoemtrical models and program itself.
+        Each module is equipped with common and dedicated widgets which store the functions to be executed on the geometrical models and program itself.
         The information is shared between modules. 
         It ensures that airfoils created in Airfoil Designer can be used to create wings. 
-        If any new airfoii is created inside 3D module, it is possible to refine it in Airfoil Designer.
+        If any new airfoil is created inside 3D module, it is possible to refine it in Airfoil Designer.
         Use buttons below to learn more about specific modules:
       </p>
       <div class="wrap">
@@ -55,7 +55,12 @@ const chapters = [
             </div>
           </a>
         </div>
-      </div>`
+      </div>
+      <p>
+        Modules are strictly connected with each other. This simplified schematic shows the workflow applied between the modules.
+      </p>
+      <img src="v0.4/assets/Daedalus_modules_schematics.svg" alt="Modules Workflow" style="width: 100%;">  
+      `
   },
   {
     group: "Program",
@@ -63,29 +68,29 @@ const chapters = [
     title: "Getting started",
     edit_date: "11.11.2026",
     body: `
-      <p>Once DAEDALUS program is started user will be welcomed by Home Screen of the program. Home Screen consists of Card which categorise the buttons:</p>
+      <p>Once DAEDALUS program is started user will be welcomed by Home Screen of the program. Home Screen consists of Card which categories the buttons:</p>
       <ul>
           <li><b>New</b> allows stores 2 buttons: 1. <b>New Airfoil Design</b> - program opens in the Airfoil Module, 2. <b>New Wing Design</b> - program opens in Wing Module.</li>
-          <li><b>Open</b> if any project has been created with Daeadalus user can quickly get back to it from this level.</li>
+          <li><b>Open</b> if any project has been created with Daedalus user can quickly get back to it from this level.</li>
           <li><b>User manual</b> if help is needed an online manual can be opened from here.</li>
-          <li><b>Online Access</b> opens web browser with latest realise notes or on the Daedalus website (reqires ethernet connection)</li>
+          <li><b>Online Access</b> opens web browser with latest release notes or on the Daedalus website (requires ethernet connection)</li>
           <li><b>Preferences</b> opens preferences windows to edit the settings before working with program.</li>
       </ul>
       <img src="v0.4/assets/home_screen.png" width="100%"> 
       
       <h2>New Airfoil Design</h2>
       <p>Triggering the <i>New Airfoil Design</i> guides user directly to Airfoil Module where new airfoils can be created from scratch with precise control over the airfoils general shape and curvature.</p>
-      <p>Open a new project and a default airfoil is created. It can be accessed via Arirfoil Tree. Use available widgets to load a reference airfoil or adjust the parameters standalone to achieve the desired shape.</p>
+      <p>Open a new project and a default airfoil is created. It can be accessed via Airfoil Tree. Use available widgets to load a reference airfoil or adjust the parameters standalone to achieve the desired shape.</p>
       <p>Once the airfoil forming is completed it can be:</p>
       <ul>
-        <li>Assigend to any segment in the Wing Module to create 3D wing.</li>
+        <li>Assigned to any segment in the Wing Module to create 3D wing.</li>
         <li>Saved to '.arf.ddls' format to preserve the shape and append it in different projects.</li>
         <li>Exported to '.dxf' format and imported to any CAD software.</li>
       </ul>
 
       <h2>New Wing Design</h2>
       <p>Triggering the <i>New Wing Design</i> guides user directly to Wing Module where new Wings can be created from scratch. 
-      Wings are part of components, which are spoosed to work as a wing assembly for multielement wings, wings with flaps & slots or similar. 
+      Wings are part of components, which are supposed to work as a wing assembly for multi-element wings, wings with flaps & slots or similar. 
       Each wing than stores the segments which are closely connected to airfoil and therefore give the wing its shape.
       Inside Wing Module a basic Airfoil shape editing tools are available.</p>
       <p>Open a new project and a default empty component is created. It can be accessed via Object Tree. 
@@ -101,7 +106,7 @@ const chapters = [
     group: "Program",
     id: "program-common-widgets",
     title: "Common Widgets",
-    edit_date: "2.11.2026",
+    edit_date: "02.11.2026",
     body: `
       <p>There are 2 types of widgets in the Daedalus program. 
         <strong>Common widgets</strong> are widgets shared between the modules. 
@@ -115,7 +120,7 @@ const chapters = [
         <p> The following menus are part of the Menu Bar and are common between the modules: </p>
 
       <h3 id="FileMenu">File Menu</h3>
-      <p>The main goal is to give a user control over the project, therefore these functions are avaiable:</p>
+      <p>The main goal is to give a user control over the project, therefore these functions are available:</p>
       <ul>
           <li><b>New:</b> Start a new project.</li>
           <li><b>Open:</b> Load an existing project file.</li>
@@ -134,7 +139,7 @@ const chapters = [
       </ul>
 
       <h3 id="ModuleMenu">Module menu</h3>
-      <p>Allows user to change betwwen the modules. Available modules are:</p>
+      <p>Allows user to change between the modules. Available modules are:</p>
       <ul>
         <li><a href="#manual/airfoil-overview" class="button-link">Airfoil Designer</a></li>
         <li><a href="#manual/wing-overview" class="button-link">Wing Designer</a></li>
@@ -143,7 +148,7 @@ const chapters = [
       <h3 id="ProgramMenu">Program Menu</h3>
       <p> Allows user to interact and get information about the program itself. Basic interactions are:</p>
       <ul>
-          <li><b>User Manual:</b> If user gets lost while using program, user manual can be displyed from here.</li>
+          <li><b>User Manual:</b> If user gets lost while using program, user manual can be displayed from here.</li>
           <li><b>About:</b> Show information about the program.</li>
           <li><b>Preferences:</b> Adjust program settings.</li>
       </ul>
@@ -169,6 +174,7 @@ const chapters = [
           <span>Edit Description</span>
         </div>
       </div>
+      
       <h2>Description Widget</h2>
       <p>Description widget consists of:</p>
       <ul>
@@ -181,9 +187,9 @@ const chapters = [
       <h2>Logger Console</h2>
       <p>The logger console has been created to display the <b><i>toolout.log</i></b> file which is created every time the program starts. 
         This file stores the log about the triggered actions and their output. It stores several log levels: DEBUG, INFO, WARNING, ERROR, CRITICAL.
-        This file can be shared with developer completely voluntarily to help with bugfixing in the program.</p>
+        This file can be shared with developer completely voluntarily to help with bug-fixing in the program.</p>
       <p>The logger console displays only limited information, it is: INFO, WARNING, ERROR, CRITICAL.
-        It helps user to understand if the action has been finished or wheather any errors appeared during function execution, likely cause or tip to resolve the issue.</p>
+        It helps user to understand if the action has been finished or whether any errors appeared during function execution, likely cause or tip to resolve the issue.</p>
       `
   },
   {
@@ -200,11 +206,11 @@ const chapters = [
         <li><strong>Length:</strong> allows to set length unit (for now only meters available)</li>
         <li><strong>Angle:</strong> allows to set angle unit (for now only radians)</li>
       </ul>
-      <p><strong>General performance: </strong> Allows user to choose the details level in graphics rendering. Performace level is set using slider where 10 is lowest and 100 is highest detail level.</p>
-      <p><strong>Color Scheme: </strong> since v0.4 it is possible to change the color scheme of the program, for users who prefer more colorful or dark themes. Currently 4 schemes are availble.</p>
+      <p><strong>General performance: </strong> Allows user to choose the details level in graphics rendering. Performance level is set using slider where 10 is lowest and 100 is highest detail level.</p>
+      <p><strong>Color Scheme: </strong> since v0.4 it is possible to change the color scheme of the program, for users who prefer more colorful or dark themes. Currently 4 schemes are available.</p>
       <ul>
-        <li><strong>Daedalus-Light</strong> specific theme design around nright colors of color pallete indended for the program. <strong>Default theme</strong></li>
-        <li><strong>Daedalus-Dark</strong> specific theme design around darker colors of color pallete indended for the program.</li>
+        <li><strong>Daedalus-Light</strong> specific theme design around light colors of color palette intended for the program. <strong>Default theme</strong></li>
+        <li><strong>Daedalus-Dark</strong> specific theme design around darker colors of color palette intended for the program.</li>
         <li><strong>Light</strong> plain bright scheme, default for the PyQt6 widgets with minor changes.</li>
         <li><strong>Dark</strong> plain dark scheme based on GitHub users recommendation for PyQt6 dark themes. </li>
       </ul>
@@ -215,66 +221,31 @@ const chapters = [
     group: "Airfoil Designer",
     id: "airfoil-overview",
     title: "Airfoil Designer overview",
-    edit_date: "7.11.2026",
+    edit_date: "05.12.2026",
     body: `
-      <!-- Airfoil Designer Section -->
-      <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
-
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
-        </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="message-stripe"></div>
-    </div>
-
-
-      <div id="airfoil" class="page-section">
-        <div id="ADoverview">
-          <p>Airfoil designer module allows user to design, modify and export airfoils using control points and geometry tools. <br>
-            Airfoils are defined as 4 splines, each for:</p>
-            <ul>
-              <li>Pressure Side</li>
-              <li>Suction Side</li>
-              <li>Leading Edge</li>
-              <li>Trailing Edge</li>
-            </ul>
-          <p>It is belived that with such definition it would be easier to create such airfoil and ensure clean geometry to any CFD software as well as manufacturing.
-            To Help with creation of airfoil, designer consists of widgets and other elements such as:</p>
-            <ul>
-              <li>Common Widgets</li>
-              <li>Module Specific Widgets</li>
-              <li>2D Viewport with grid and ruler</li>
-              <li>Reference handling functions</li>
-              <li>Refined geometry definition</li>
-            </ul>
-          <img src="v0.4/assets/AirfoilDesigner/airfoil_designer_elements.jpg" alt="Airfoil Designer Elements" style="width: stretch;"/>
-        </div>`
+      <p>
+        Airfoil designer module allows user to design, modify and export airfoils using control points and geometry tools. <br>
+        Airfoils are defined as 4 splines, each for:
+      </p>
+      <ul>
+        <li>Pressure Side</li>
+        <li>Suction Side</li>
+        <li>Leading Edge</li>
+        <li>Trailing Edge</li>
+      </ul>
+      <p>
+        It is believed that with such definition it would be easier to create such airfoil and ensure clean geometry to any CFD software as well as manufacturing.
+        To Help with creation of airfoil, designer consists of widgets and other elements such as:
+      </p>
+      <ul>
+        <li>Common Widgets</li>
+        <li>Module Specific Widgets</li>
+        <li>2D Viewport with grid and ruler</li>
+        <li>Reference handling functions</li>
+        <li>Refined geometry definition</li>
+      </ul>
+      <img src="v0.4/assets/AirfoilDesigner/airfoil_designer_elements.jpg" alt="Airfoil Designer Elements" style="width: stretch;"/>
+      `
   },
   {
     group: "Airfoil Designer",
@@ -318,7 +289,7 @@ const chapters = [
       <div class="message-stripe"></div>
     </div>
 
-    <p>Daealus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continutity between the establishing curves.</p>
+    <p>Daedalus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continuity between the establishing curves.</p>
 
     <p>Each airfoil is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>. 
     For each of four establishing splines they generate a set of points which are used as anchors and poles for the created splines. This way a curve for:</p>
@@ -334,7 +305,7 @@ const chapters = [
     <p>Airfoil Designer module is equipped with certain set of functions to manage the airfoils.</p>
 
     <h3>Editing the shape</h3>
-    <p>This is the most important operation avaiable to be performed in the Airfoil Designer.
+    <p>This is the most important operation available to be performed in the Airfoil Designer.
     It relies on three widgets. First is the <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a> which requires user to select specific airfoil (or airfoil's element) from the Tree.
     Selecting the airfoil triggers:</p>
     <ul>
@@ -359,11 +330,11 @@ const chapters = [
     <h3>Save Airfoil</h3>
     <p>It is possible to save a single airfoil instead of the whole Daedalus Project. First select an airfoil in <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a>. 
     Call for <i>Save Airfoil</i> function. A dialog will open asking for the name and location of the selected Airfoil. Press <i>Save</i> to save the airfoil. 
-    The airfoil will also be renamed according to specified name. It is possible to rename airfoil beforehand to ommit specifying the name in dialog.</p>
+    The airfoil will also be renamed according to specified name. It is possible to rename airfoil beforehand to omit specifying the name in dialog.</p>
 
     <h3>Append Airfoil</h3>
     <p>Any airfoil saved in '.arf' (Daedalus airfoil format of v0.3) and/or '.arf.ddls' (Daedalus airfoil format of v0.4) can be imported to Daedalus project.
-    Call for <i>Append Airfoil</i> function opens a dialog where an airfoil from an exisitng file can be appended into the project. An airfoil can than be freely edited or used in other modules right away.</p>
+    Call for <i>Append Airfoil</i> function opens a dialog where an airfoil from an existing file can be appended into the project. An airfoil can than be freely edited or used in other modules right away.</p>
     
     <div class="message-card" purpose="info">
       <div class="message-stripe"></div>
@@ -379,7 +350,7 @@ const chapters = [
 
             <span class="message-status">
               <span class="message-dot"></span>
-              Verion change
+              VERSION CHANGE
             </span>
           </div>
 
@@ -414,7 +385,7 @@ const chapters = [
 
             <span class="message-status">
               <span class="message-dot"></span>
-              Lack of feature
+              LACK OF FEATURE
             </span>
           </div>
 
@@ -437,15 +408,15 @@ const chapters = [
     <p>This airfoil changes the LE, TE angles and wedge angles. It also swaps the position of Pressure and Suction side to follow their function in the flow.</p>
     
     <h3>Export Airfoil</h3>
-    <p>Airfoils created in Daedalus are just a set of parameters which using the appropraite equations create a splines. 
-    Yet, this set of parameters is not universal between softwares, therefore if an airfoil is to be used especailly in the CAD software it needs to be exported to any of the standard formats.</p>
+    <p>Airfoils created in Daedalus are just a set of parameters which using the appropriate equations create a splines. 
+    Yet, this set of parameters is not universal between softwares, therefore if an airfoil is to be used especially in the CAD software it needs to be exported to any of the standard formats.</p>
     <p>At this moment Daedalus can export airfoils to '.dxf' format. To do so select desired airfoil in <i>Airfoil Tree</i> and trigger <i>Export Airfoil</i> function. 
     A dialog pops out and asks for the exported file name and directory. Confirm the operation to finish the process.</p>
 
     <h3>Rename Airfoil</h3>
     <p>Airfoils in the project can be renamed, but they must have unique names as it is the way to match them to correct 3D objects after project is saved.</p>
     <p>Execute <i>Rename Airfoil</i> function and specify the new name. The name will be checked and modified by internal <i>ensure_unique_name</i> process.
-    If the name is already taken by different airfoil last modified airfoil will be changed and an intiger will be added to its end. (e.g. Airfoil.001)</p>
+    If the name is already taken by different airfoil last modified airfoil will be changed and an integer will be added to its end. (e.g. Airfoil.001)</p>
 
     <h3>Fit to Reference</h3>
     <p>It is possible to match the selected airfoil to the specified reference, by using a process which iteratively reduces the distance between the airfoil and the reference.</p>
@@ -559,7 +530,7 @@ const chapters = [
     </table>
 
     <h2 id="AirfoilStats" >Statistics</h2>
-    <p><i>Statistics store the numerical values (intigers or float).</i></p>
+    <p><i>Statistics store the numerical values (integers or float).</i></p>
     <p>An airfoil object has been equipped with <b>5 statistics</b> that can be follow through the airfoil creation.</p>
     <table>
       <caption>List of statistics</caption>
@@ -598,7 +569,7 @@ const chapters = [
       <summary><b>New Airfoil definition</b></summary>
       <p>
         Several changes were made in the Airfoil Designer including a new airfoil definition. New airfoil definition divides the airfoil's parameters into:<br>
-          - <b>main paramters</b> - which allow to specify thickness, legnth and angles<br>
+          - <b>main parameters</b> - which allow to specify thickness, length and angles<br>
           - <b>curvature parameters</b> - which refine the airfoil and control the shape of the curves
       </p>
     </details>
@@ -618,7 +589,7 @@ const chapters = [
       <p>New functions:</p>
       <ul>
         <li><b>Duplicate</b> selected airfoil</li>
-        <li><b>Fit to Reference</b> shows a widgets where interatively an airfoil can be matched with a reference</li>
+        <li><b>Fit to Reference</b> shows a widgets where iteratively an airfoil can be matched with a reference</li>
       </ul>
       <p>Removed functions:</p>
       <ul>
@@ -630,16 +601,48 @@ const chapters = [
     group: "Airfoil Designer",
     id: "airfoil-references",
     title: "References",
-    edit_date: "21.11.2026",
+    edit_date: "05.12.2026",
     body: `
       <p>Daedalus allows to load an airfoil from an external source and to display it in the background in the Airfoil Designer Module as a reference. 
-      Such airfoil will appear behind the displayed airfoil and can guide the user to modify the parameters in the way to resamble it's shape or compare one to another.
-      Reference airfoil will not be a part of export or will not be saved in the project therefore on restart repeated import is required.</p>
+      Such airfoil will appear behind the displayed airfoil and can guide the user to modify the parameters in the way to resemble it's shape or compare one to another.</p>
+      
+      <div class="message-card" purpose="info">
+        <div class="message-stripe"></div>
+
+        <div class="message-content">
+          <div class="message-icon">
+            <span>ℹ</span>
+          </div>
+
+          <div class="message-main">
+            <div class="message-heading">
+              <span class="message-label">IMPORTANT NOTICE</span>
+
+              <span class="message-status">
+                <span class="message-dot"></span>
+                LACK OF FEATURE
+              </span>
+            </div>
+
+            <h3>References are not saved</h3>
+
+            <p>
+              Reference airfoil will not be a part of export or will not be saved in the project therefore on restart repeated import is required.
+            </p>
+
+          </div>
+        </div>
+
+        <div class="message-stripe"></div>
+      </div>
+
+      <p>The workflow between References and Airfoils was described using the simplified schematic</p>
+      <img src="v0.4/assets/AirfoilDesigner/References_schematics.svg" alt="Modules Workflow" style="width: 100%;">
 
       <h2>Importing the references</h2>
       <p>It is possible to load as a reference following airfoil format:</p>
       <ul>
-        <li><strong>XY-point</strong> - a point cloud/XY points/selig format is a well known format for airfoil shape storage. Download it from any databes and load to the Daedalus as reference. This reference has <b>grey</b> solid edges</li>
+        <li><strong>XY-point</strong> - a point cloud/XY points/selig format is a well known format for airfoil shape storage. Download it from any database and load to the Daedalus as reference. This reference has <b>grey</b> solid edges</li>
         <li><strong>Daedalus v0.3 .arf</strong> - a save format form previous version Daedalus program. Since airfoil definition has changed and load-up from old format file may be corrupted it is possible to check imported geometery with reference. This reference is displayed with <b>standard-color</b> dashed edges. (Reference is loaded and rendered with old algorythm to ensure the same shape).</li>
         <li><strong>Daedalus v0.4 .arf.ddls</strong> - any airfoil saved standalone can be imported as reference. This reference is displayed with <b>standard-color</b> dashed edges.</li>
       </ul>
@@ -654,18 +657,22 @@ const chapters = [
       <h2>Editing references</h2>
       <p>Editing is only possible for references defined as <strong>XY-point</strong>.</p>
       <p>Select an airfoil from the list. Press <button>Edit</button> button. 
-      A pop-up dialog appreas and asks for the scaling factor of a reference airfoil. 
-      Confirm the input value and an airfoil will be scaled automaticaly  in the viewport. 
+      A pop-up dialog appears and asks for the scaling factor of a reference airfoil. 
+      Confirm the input value and an airfoil will be scaled automatically  in the viewport. 
       Last scaling factor is remembered.</p>
+
+      <h2>Fit to references</h2>
+      <p>An algorithm which tries to match the DDLS CAD airfoil to reference from XY-point. To reverse engineer reference, if you will.
+      As this is quite complex process a dedicated article has been created to describe it: <a href="#manual/airfoil-fit2ref">Fit2Ref</a></p>
       `
   },
   {
     group: "Airfoil Designer",
     id: "airfoil-widgets",
     title: "Widgets overview",
-    edit_date: "03.12.2026",
+    edit_date: "05.12.2026",
     body: `
-      <p>Airfoil Designer is eqipped with a set of widgets to help navigate and speed up the workflow. Instead of common widgets several widgets have been designed solely for AD.</p>
+      <p>Airfoil Designer is equipped with a set of widgets to help navigate and speed up the workflow. Instead of common widgets several widgets have been designed solely for AD.</p>
 
       <h2 id="ADMenuBar">Menu Bar overview</h2>
 
@@ -673,7 +680,7 @@ const chapters = [
       <p>See the <a href="#manual/program-common-widgets/FileMenu">File menu details</a></p>
           
       <h3>Edit menu</h3>
-      <p>Allows user to interact with Airfoil Designer. Contains basic functinality required to create, recreate, modify, reload airfoils</p>
+      <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
       <ul>
           <li><b>Add Airfoil:</b> Add a new airfoil to your project.</li>
           <li><b>Duplicate Airfoil:</b> Select an airfoil than create it's duplicate.</li>
@@ -682,16 +689,16 @@ const chapters = [
           <li><b>Save Airfoil:</b> Save the selected airfoil to a standalone '.arf.ddls' file.</li>
           <li><b>Export Airfoil:</b> Export the selected airfoil to a DXF format.</li>
           <li><b>Flip Airfoil:</b> Flip the selected airfoil horizontally.</li>
-          <li><b>Rename Airfoil:</b> Change the name of the selected airfoil. In case of conflict unique name will be assigend.</li>
+          <li><b>Rename Airfoil:</b> Change the name of the selected airfoil. In case of conflict unique name will be assigned.</li>
           <li><b>Fit to Reference:</b> Fit the airfoil to a reference. <a href="#manual/airfoil-fit2ref">Learn more</a></li>
       </ul>
 
       <h3 id="ADReferenceMenu">Reference menu</h3>
-      <p>Allows user to interact with References in the Airfoil Designer's background. Contains basic functinality required to add, manage and edit reference airfoils. <a href="#manual/airfoil-reference">Learn more about references</a>:</p>
+      <p>Allows user to interact with References in the Airfoil Designer's background. Contains basic functionality required to add, manage and edit reference airfoils. <a href="#manual/airfoil-reference">Learn more about references</a>:</p>
       <ul>
           <li><b>Add Reference:</b> Add a new reference airfoils to your project.</li>
           <li><b>Manage Reference:</b> References can be deleted or edited.</li>
-          <li><b>Reference instances:</b> Below the two mentioned functions a list of currently avaiable references is populated. Select or deseselect references here to show or hide them in viewport.</li>
+          <li><b>Reference instances:</b> Below the two mentioned functions a list of currently available references is populated. Select or deselect references here to show or hide them in viewport.</li>
       </ul>
 
       <h3>View menu</h3>
@@ -708,9 +715,35 @@ const chapters = [
 
       <h3>Program menu</h3>
       <p>See the <a href="#manual/program-common-widgets/ProgramMenu">Program menu details</a>.</p>
+
+      <h2>Tool Bar</h2>
+      <p>As an addition to the Common Toolbar, each module is equipped with it's own set of tools. 
+        For Airfoil Designer following tools were exposed.</p>
+      <div style="display: flex; justify-content: space-evenly;">
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AddAirfoil.svg" height="48px">
+          <span>New Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AppendAirfoil.svg" height="48px">
+          <span>Append Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/DeleteAirfoil.svg" height="48px">
+          <span>Delete Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/FlipAirfoil.svg" height="48px">
+          <span>Flip Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/SaveAirfoil.svg" height="48px">
+          <span>Save Airfoil</span>
+        </div>
+      </div>
         
       <h2 id="ADViewport">Viewport overview</h2>
-      <p>Airfoil Designer is equiped with OpenGL 2D viewport. It is partially interactive and is mostly used to display the geometry being created andd it's references.</p>
+      <p>Airfoil Designer is equipped with OpenGL 2D viewport. It is partially interactive and is mostly used to display the geometry being created and it's references.</p>
       <h3>Navigation</h3>
       <table style="width: stretch;">
         <caption>List of navigation options in 2D viewport</caption>
@@ -753,12 +786,12 @@ const chapters = [
       <h2 id="ADArfTree">Airfoil Tree overview</h2>
       <p>Airfoil tree widget is essential element of Airfoil Designer workflow. 
       It's primary function is to display all the airfoils in current project. 
-      Secondary, it is neccessary to select an airfoil in the widget to perform some operations (e.g. delete an airfoil, fit2reference or flip).
+      Secondary, it is necessary to select an airfoil in the widget to perform some operations (e.g. delete an airfoil, fit2reference or flip).
       </p>
       <p>Since v0.4 airfoils must have unique names as it is main link between objects.</p>
       <p>Airfoils in Daedalus are created using 4 splines which are represented in a list below main airfoil. 
       Although selecting any child of parent airfoil can influence other widgets and actions, program always remembers the main airfoil.
-      Airfoil Tree shows following informations</p>
+      Airfoil Tree shows following information</p>
       <ul>
           <li><b>Name:</b> shows names of airfoils in the project</li>
           <li><b>Elements:</b> shown after expanding the list. They link to each spline creating an airfoil.</li>
@@ -768,7 +801,6 @@ const chapters = [
         </ul>
       <img src="v0.4/assets/AirfoilDesigner/AD_AirfoilTree.png" alt="Airfoil Designer Elements" style="height: 30vh; max-width: 100%;"/>
         
-
       <h2 id="ADParamTab">Parameter Table overview</h2>
 
       <p> Parameter table widget shows parameters of a selected airfoil. Table is divided into 4 columns:
@@ -808,7 +840,7 @@ const chapters = [
           <ul>
             <li><b>Name:</b> name of the reference</li>
             <li><b>Format:</b> format of the reference e.g. XY_points or DDLS</li>
-            <li><b>Visible:</b> inside this colum a checkbox appears. On check an airfoil is diplayed in viewport, uncheck to hide.</li>
+            <li><b>Visible:</b> inside this column a checkbox appears. On check an airfoil is displayed in viewport, uncheck to hide.</li>
           </ul></li>
         <li><button>+</button> button to add new reference.</li>
         <li><button>-</button> button to remove selected references. Works for multi-select.</li>
@@ -816,7 +848,6 @@ const chapters = [
       </ul>
       <p>More details about references can be found here: <a href="#manual/airfoil-references">Airfoil References</a></p>
       <img src="v0.4/assets/AirfoilDesigner/AD_ReferenceWidget.png" alt="Airfoil Designer Elements" style="height: 20vh; max-height: 400px;"/><br>
-      
       `
   },
   {
@@ -868,9 +899,9 @@ const chapters = [
       <h2>Before you start</h2>
       <ol>
         <li>Open or create a project and select the airfoil you want to modify in the Airfoil Designer tree. The fit starts from this airfoil's current shape.</li>
-        <li>Prepare your reference. The algorythm currently accepts '.txt', and '.dat' files. Coordinate files should contain one ordered airfoil contour with finite X/Y coordinates.</li>
+        <li>Prepare your reference. The algorithm currently accepts '.txt', and '.dat' files. Coordinate files should contain one ordered airfoil contour with finite X/Y coordinates.</li>
         <li>If you want to modify the reference airfoil before fitting use <a href="#manual/airfoil-widgets/ADReferenceMenu">Airfoil Designer Reference Widgets</a>.
-        If the reference already meets your expectaition you can load it directly in the Fit to Reference widget.</li>
+        If the reference already meets your expectation you can load it directly in the Fit to Reference widget.</li>
       </ol>
 
 
@@ -888,11 +919,11 @@ const chapters = [
 
             <span class="message-status">
               <span class="message-dot"></span>
-              disclamer
+              DISCLAIMER
             </span>
           </div>
 
-          <h3>Disclamer</h3>
+          <h3>Fitting only the geometry</h3>
 
           <p>
             Keep in mind that the fit is geometric: it matches contours, not lift, drag, stability, or other aerodynamic properties.
@@ -952,7 +983,7 @@ const chapters = [
       The optimizer is bounded and local: it returns the best feasible candidate it evaluated for the selected starting airfoil, divisions, parameters, and bounds. 
       It does not guarantee a global best fit or aerodynamic equivalence.</p>
 
-      <p>Despite many attempt's to calibrate the fitting algorythm after the fitting manual adjustment may still be required. 
+      <p>Despite many attempt's to calibrate the fitting algorithm after the fitting manual adjustment may still be required. 
       It is therefore recommended to treat the fitting as a guide for good match with original airfoil that still needs manual refinement. 
       With increased database of airfoil to adjust the fitting factors future version should be able to fine-tune the process.</p>
 
@@ -996,7 +1027,7 @@ const chapters = [
         </tbody>
       </table>
 
-      <p>For implementation details, calibration examples, tests, weighting, and the optimizer's exact objective, the relevant code doumentation will be created.</p>`
+      <p>For implementation details, calibration examples, tests, weighting, and the optimizer's exact objective, the relevant code documentation will be created.</p>`
   },
   {
     group: "Wing Designer",
@@ -1044,20 +1075,20 @@ const chapters = [
       <div id="wing" class="page-section active">
         <div id="WDoverview">
           <p>Assemble full wings from created / established in Airfoil Designer profiles.
-          Wing designer module allows useer to design, modify and export 3D wing geometries<br>
+          Wing designer module allows user to design, modify and export 3D wing geometries<br>
           Wings are defined as a structures consisting of:
             <ul>
-              <li><b>Components:</b> Primary object consits of wing (representation of e.g. Rear Wing in racecar )</li>
-              <li><b>Wings:</b> Secondary object consits of segments (representation of e.g. 1st Wing of Rear Wing )</li>
+              <li><b>Components:</b> Primary object consists of wing (representation of e.g. Rear Wing in race car )</li>
+              <li><b>Wings:</b> Secondary object consists of segments (representation of e.g. 1st Wing of Rear Wing )</li>
               <li><b>Segments:</b> Constructional element of the wing. Give Wing a shape (representation of e.g. Ribs inside Wing )</li>
             </ul>
-            It is belived that with such definition it would be easier to create such airfoil and ensure clean geometry to any CFD software as well as manufacturing.
+            It is believed that with such definition it would be easier to create such airfoil and ensure clean geometry to any CFD software as well as manufacturing.
             To Help with creation of wings, designer consists of elements such as:
             <ul>
               <li>Menu Bar</li>
               <li>Viewport</li>
               <li>Geometry storage</li>
-              <li>Parameters tabele</li>
+              <li>Parameters table</li>
             </ul>
           </p>
           <img src="v0.4/assets/WingDesigner/wing_workbench.jpg" alt="Wing Workbench" style="height: 60vw; max-height: 400px;"/>
@@ -1110,12 +1141,12 @@ const chapters = [
           <h3>File menu</h3>
           See the <a href="#manual/program-overview/FileMenu">File menu details</a>.
           <h3>Edit menu</h3>
-          <p>Allows user to interact with Airfoil Designer. Contains basic functinality required to create, recreate, modify, reload airfoils</p>
+          <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
           <ul>
               <li><b>Add Component:</b> Add a new component to your project.</li>
               <li><b>Delete Component:</b> deletes selected component from a project.</li>
               <li><b>Add Wing:</b> adds new wing under selected component</li>
-              <li><b>Delete Wing:</b> deletes selected wing from a compoent</li>
+              <li><b>Delete Wing:</b> deletes selected wing from a component</li>
               <li><b>Add Segment:</b> adds a new segment to selected wing</li>
               <li><b>Delete Segment:</b> removes selected segment from wing</li>
           </ul>
@@ -1142,7 +1173,7 @@ const chapters = [
         
         <div id="WDViewport">
           <h2>Viewport overview</h2>
-          <p>Wing Designer is equiped with OpenGL 3D viewport. To navigate in viewport use mouse:</p>
+          <p>Wing Designer is equipped with OpenGL 3D viewport. To navigate in viewport use mouse:</p>
             <ul>
               <li><b>Left Mouse Button LMB:</b> rotate viewport along center</li>
               <li><b>Middle Mouse Button MMB:</b> translate viewport</li>
@@ -1161,7 +1192,7 @@ const chapters = [
         
         <div id="WDStorage">
           <h2>Wing Storage overview</h2>
-          <p>Wing storage widget display all the elements in current project. To perform some operations (e.g. delete a segment) it is neccessary to select one element in the widget. 
+          <p>Wing storage widget display all the elements in current project. To perform some operations (e.g. delete a segment) it is necessary to select one element in the widget. 
           </p>
           <ul>
               <li><b>Name:</b> show an element name for representation</li>

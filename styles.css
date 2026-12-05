@@ -1007,7 +1007,7 @@ input[type="range"] {
   .nav-link { min-width: 43px; min-height: 43px; }
 
   .wiki {
-    padding: 35px 16px 100px;
+    padding: 35px 16px 35px;
   }
 
   .wiki-head {
