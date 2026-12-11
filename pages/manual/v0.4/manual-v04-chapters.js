@@ -282,13 +282,196 @@ const chapters = [
       <img src="v0.4/assets/AirfoilDesigner/airfoil_designer_elements.jpg" alt="Airfoil Designer Elements" style="width: stretch;"/>
       `
   },
+    {
+    group: "Airfoil Designer",
+    id: "airfoil-widgets",
+    title: "Widgets overview",
+    edit_date: "05.12.2026",
+    body: `
+      <p>Airfoil Designer is equipped with a set of widgets to help navigate and speed up the workflow. Instead of common widgets several widgets have been designed solely for AD.</p>
+
+      <h2 id="ADMenuBar">Menu Bar overview</h2>
+
+      <h3>File menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/FileMenu">File menu details</a></p>
+          
+      <h3>Edit menu</h3>
+      <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
+      <ul>
+          <li><b>Add Airfoil:</b> Add a new airfoil to your project.</li>
+          <li><b>Duplicate Airfoil:</b> Select an airfoil than create it's duplicate.</li>
+          <li><b>Append Airfoil:</b> Import an airfoil from a '.arf.ddls' file.</li>
+          <li><b>Delete Airfoil:</b> Remove the selected airfoil.</li>
+          <li><b>Save Airfoil:</b> Save the selected airfoil to a standalone '.arf.ddls' file.</li>
+          <li><b>Export Airfoil:</b> Export the selected airfoil to a DXF format.</li>
+          <li><b>Flip Airfoil:</b> Flip the selected airfoil horizontally.</li>
+          <li><b>Rename Airfoil:</b> Change the name of the selected airfoil. In case of conflict unique name will be assigned.</li>
+          <li><b>Fit to Reference:</b> Fit the airfoil to a reference. <a href="#manual/airfoil-fit2ref">Learn more</a></li>
+      </ul>
+
+      <h3 id="ADReferenceMenu">Reference menu</h3>
+      <p>Allows user to interact with References in the Airfoil Designer's background. Contains basic functionality required to add, manage and edit reference airfoils. <a href="#manual/airfoil-reference">Learn more about references</a>:</p>
+      <ul>
+          <li><b>Add Reference:</b> Add a new reference airfoils to your project.</li>
+          <li><b>Manage Reference:</b> References can be deleted or edited.</li>
+          <li><b>Reference instances:</b> Below the two mentioned functions a list of currently available references is populated. Select or deselect references here to show or hide them in viewport.</li>
+      </ul>
+
+      <h3>View menu</h3>
+      <p>Allows user to control the viewport</p>
+      <ul>
+        <li><b>Fit View:</b> resets the view. Selected airfoil will appear in the center of the screen.</li>
+      </ul>
+
+      <h3>Window menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/WindowMenu">Window menu details</a>.</p>
+
+      <h3>Module menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ModuleMenu">Module menu details</a>.</p>
+
+      <h3>Program menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ProgramMenu">Program menu details</a>.</p>
+
+      <h2>Tool Bar</h2>
+      <p>As an addition to the Common Toolbar, each module is equipped with it's own set of tools. 
+        For Airfoil Designer following tools were exposed.</p>
+      <div style="display: flex; justify-content: space-evenly;">
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AddAirfoil.svg" height="48px">
+          <span>New Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AppendAirfoil.svg" height="48px">
+          <span>Append Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/DeleteAirfoil.svg" height="48px">
+          <span>Delete Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/FlipAirfoil.svg" height="48px">
+          <span>Flip Airfoil</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/SaveAirfoil.svg" height="48px">
+          <span>Save Airfoil</span>
+        </div>
+      </div>
+        
+      <h2 id="ADViewport">Viewport overview</h2>
+      <p>Airfoil Designer is equipped with OpenGL 2D viewport. It is partially interactive and is mostly used to display the geometry being created and it's references.</p>
+      <h3>Navigation</h3>
+      <table style="width: stretch;">
+        <caption>List of navigation options in 2D viewport</caption>
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Key</th>
+            <th>Trigger</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Translate</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Press&Hold</td>
+          </tr>
+          <tr>
+            <td>Zoom in/out</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Scroll up/down</td>
+          </tr>
+          <tr>
+            <td>Zoom in/out</td>
+            <td>Middle Mouse Button (MMB) + Shift</td>
+            <td>Press&Hold</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <h3>Elements</h3>
+      <ul>
+        <li><b>Wireframe:</b> shows a shape of an airfoil. Consists of four splines created from control points</li>
+        <li><b>Control points:</b> visualization of points defining splines, each color represents different spline Control Point.</li>
+        <li><b>Construction:</b> shows a connection between control points</li>
+        <li><b>Grid:</b> displays a net in the background to help visualize dimensions and to navigate</li>
+        <li><b>Ruler:</b> shows a dimensions that grid represents, at the same time show a project unit</li>    
+      </ul>
+      <img src="v0.4/assets/AirfoilDesigner/AD_Viewport.png" alt="Airfoil Designer Elements" style="width: 100%;"/>
+        
+      <h2 id="ADArfTree">Airfoil Tree overview</h2>
+      <p>Airfoil tree widget is essential element of Airfoil Designer workflow. 
+      It's primary function is to display all the airfoils in current project. 
+      Secondary, it is necessary to select an airfoil in the widget to perform some operations (e.g. delete an airfoil, fit2reference or flip).
+      </p>
+      <p>Since v0.4 airfoils must have unique names as it is main link between objects.</p>
+      <p>Airfoils in Daedalus are created using 4 splines which are represented in a list below main airfoil. 
+      Although selecting any child of parent airfoil can influence other widgets and actions, program always remembers the main airfoil.
+      Airfoil Tree shows following information</p>
+      <ul>
+          <li><b>Name:</b> shows names of airfoils in the project</li>
+          <li><b>Elements:</b> shown after expanding the list. They link to each spline creating an airfoil.</li>
+          <li><b>Type:</b> is strongly connected to the splines. It tells what type of continuity between edges (or how many control points define the spline anchors)</li>
+          <li><b>Last modification:</b> shows a last modification date</li>
+          <li><b>Creation Date:</b> shows a date of airfoil creation</li>
+        </ul>
+      <img src="v0.4/assets/AirfoilDesigner/AD_AirfoilTree.png" alt="Airfoil Designer Elements" style="height: 30vh; max-width: 100%;"/>
+        
+      <h2 id="ADParamTab">Parameter Table overview</h2>
+
+      <p> Parameter table widget shows parameters of a selected airfoil. Table is divided into 4 columns:
+        <ul>
+        <li><strong>Parameter:</strong> name of the parameter</li>
+        <li><strong>Value:</strong> modifiable value of the parameter. To change the value use arrows or input new value in the input box. If value is incorrect parameter will go back to last know value.</li>
+        <li><strong>Nominal:</strong> shows the parameter value before change</li>
+        <li><strong>Unit:</strong> shows a unit of the parameter</li>
+      </ul>
+      <p>Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
+      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</p>
+      <ul>
+        <li><strong>LMB:</strong> 0.1</li>
+        <li><strong>LMB+Shift:</strong> 1.0</li>
+        <li><strong>LMB+Ctrl:</strong> 0.01</li>
+      </ul>
+      </p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_ParamTable.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/><br>
+
+      <h2 id="ADParamTab">Statistics Table overview</h2>
+
+      <p>Statistics table widget shows statistics of selected airfoil. Table is divided into 4 columns:
+        <ul>
+        <li><strong>Statistic:</strong> name of the statistics</li>
+        <li><strong>Value:</strong> shows the calculated value.</li>
+        <li><strong>Nominal:</strong> shows the value before changes</li>
+        <li><strong>Unit:</strong> shows a unit of the displayed statistic</li>
+      </ul>
+      <p>More details about displayed values can be found here: <a href="#manual/airfoil-geometry/AirfoilStats">Airfoil Statistics</a></p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_StatisticsTable.png" alt="Airfoil Designer Elements" style="height: 25vh; max-height: 400px;"/><br>
+
+      <h2 id="ADParamTab">Reference Widget overview</h2>
+
+      <p> Reference Widget widget allows to manage references in the project. It consists of:
+      <ul>
+        <li><strong>List:</strong> with 4 columns:
+          <ul>
+            <li><b>Name:</b> name of the reference</li>
+            <li><b>Format:</b> format of the reference e.g. XY_points or DDLS</li>
+            <li><b>Visible:</b> inside this column a checkbox appears. On check an airfoil is displayed in viewport, uncheck to hide.</li>
+          </ul></li>
+        <li><button>+</button> button to add new reference.</li>
+        <li><button>-</button> button to remove selected references. Works for multi-select.</li>
+        <li><button>Edit</button> button to scale the XY-point references.</li>
+      </ul>
+      <p>More details about references can be found here: <a href="#manual/airfoil-references">Airfoil References</a></p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_ReferenceWidget.png" alt="Airfoil Designer Elements" style="height: 20vh; max-height: 400px;"/><br>
+      `
+  },
   {
     group: "Airfoil Designer",
     id: "airfoil-geometry",
-    title: "Airfoils geometry",
+    title: "Airfoils",
     edit_date: "06.12.2026",
     body: `
-
     <p>Daedalus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continuity between the establishing curves.</p>
 
     <p>Each airfoil is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>. 
@@ -578,7 +761,8 @@ const chapters = [
       <ul>
         <li><b>Airfoil description</b> option was removed and replaced with <b>Project description</b></li>
       </ul>
-    </details>`
+    </details>
+    `
   },
   {
     group: "Airfoil Designer",
@@ -651,230 +835,10 @@ const chapters = [
   },
   {
     group: "Airfoil Designer",
-    id: "airfoil-widgets",
-    title: "Widgets overview",
-    edit_date: "05.12.2026",
-    body: `
-      <p>Airfoil Designer is equipped with a set of widgets to help navigate and speed up the workflow. Instead of common widgets several widgets have been designed solely for AD.</p>
-
-      <h2 id="ADMenuBar">Menu Bar overview</h2>
-
-      <h3>File menu</h3>
-      <p>See the <a href="#manual/program-common-widgets/FileMenu">File menu details</a></p>
-          
-      <h3>Edit menu</h3>
-      <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
-      <ul>
-          <li><b>Add Airfoil:</b> Add a new airfoil to your project.</li>
-          <li><b>Duplicate Airfoil:</b> Select an airfoil than create it's duplicate.</li>
-          <li><b>Append Airfoil:</b> Import an airfoil from a '.arf.ddls' file.</li>
-          <li><b>Delete Airfoil:</b> Remove the selected airfoil.</li>
-          <li><b>Save Airfoil:</b> Save the selected airfoil to a standalone '.arf.ddls' file.</li>
-          <li><b>Export Airfoil:</b> Export the selected airfoil to a DXF format.</li>
-          <li><b>Flip Airfoil:</b> Flip the selected airfoil horizontally.</li>
-          <li><b>Rename Airfoil:</b> Change the name of the selected airfoil. In case of conflict unique name will be assigned.</li>
-          <li><b>Fit to Reference:</b> Fit the airfoil to a reference. <a href="#manual/airfoil-fit2ref">Learn more</a></li>
-      </ul>
-
-      <h3 id="ADReferenceMenu">Reference menu</h3>
-      <p>Allows user to interact with References in the Airfoil Designer's background. Contains basic functionality required to add, manage and edit reference airfoils. <a href="#manual/airfoil-reference">Learn more about references</a>:</p>
-      <ul>
-          <li><b>Add Reference:</b> Add a new reference airfoils to your project.</li>
-          <li><b>Manage Reference:</b> References can be deleted or edited.</li>
-          <li><b>Reference instances:</b> Below the two mentioned functions a list of currently available references is populated. Select or deselect references here to show or hide them in viewport.</li>
-      </ul>
-
-      <h3>View menu</h3>
-      <p>Allows user to control the viewport</p>
-      <ul>
-        <li><b>Fit View:</b> resets the view. Selected airfoil will appear in the center of the screen.</li>
-      </ul>
-
-      <h3>Window menu</h3>
-      <p>See the <a href="#manual/program-common-widgets/WindowMenu">Window menu details</a>.</p>
-
-      <h3>Module menu</h3>
-      <p>See the <a href="#manual/program-common-widgets/ModuleMenu">Module menu details</a>.</p>
-
-      <h3>Program menu</h3>
-      <p>See the <a href="#manual/program-common-widgets/ProgramMenu">Program menu details</a>.</p>
-
-      <h2>Tool Bar</h2>
-      <p>As an addition to the Common Toolbar, each module is equipped with it's own set of tools. 
-        For Airfoil Designer following tools were exposed.</p>
-      <div style="display: flex; justify-content: space-evenly;">
-        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
-          <img src="v0.4/assets/IconPack/Classic/AddAirfoil.svg" height="48px">
-          <span>New Airfoil</span>
-        </div>
-        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
-          <img src="v0.4/assets/IconPack/Classic/AppendAirfoil.svg" height="48px">
-          <span>Append Airfoil</span>
-        </div>
-        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
-          <img src="v0.4/assets/IconPack/Classic/DeleteAirfoil.svg" height="48px">
-          <span>Delete Airfoil</span>
-        </div>
-        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
-          <img src="v0.4/assets/IconPack/Classic/FlipAirfoil.svg" height="48px">
-          <span>Flip Airfoil</span>
-        </div>
-        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
-          <img src="v0.4/assets/IconPack/Classic/SaveAirfoil.svg" height="48px">
-          <span>Save Airfoil</span>
-        </div>
-      </div>
-        
-      <h2 id="ADViewport">Viewport overview</h2>
-      <p>Airfoil Designer is equipped with OpenGL 2D viewport. It is partially interactive and is mostly used to display the geometry being created and it's references.</p>
-      <h3>Navigation</h3>
-      <table style="width: stretch;">
-        <caption>List of navigation options in 2D viewport</caption>
-        <thead>
-          <tr>
-            <th>Action</th>
-            <th>Key</th>
-            <th>Trigger</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Translate</td>
-            <td>Middle Mouse Button (MMB)</td>
-            <td>Press&Hold</td>
-          </tr>
-          <tr>
-            <td>Zoom in/out</td>
-            <td>Middle Mouse Button (MMB)</td>
-            <td>Scroll up/down</td>
-          </tr>
-          <tr>
-            <td>Zoom in/out</td>
-            <td>Middle Mouse Button (MMB) + Shift</td>
-            <td>Press&Hold</td>
-          </tr>
-        </tbody>
-      </table>
-      
-      <h3>Elements</h3>
-      <ul>
-        <li><b>Wireframe:</b> shows a shape of an airfoil. Consists of four splines created from control points</li>
-        <li><b>Control points:</b> visualization of points defining splines, each color represents different spline Control Point.</li>
-        <li><b>Construction:</b> shows a connection between control points</li>
-        <li><b>Grid:</b> displays a net in the background to help visualize dimensions and to navigate</li>
-        <li><b>Ruler:</b> shows a dimensions that grid represents, at the same time show a project unit</li>    
-      </ul>
-      <img src="v0.4/assets/AirfoilDesigner/AD_Viewport.png" alt="Airfoil Designer Elements" style="width: 100%;"/>
-        
-      <h2 id="ADArfTree">Airfoil Tree overview</h2>
-      <p>Airfoil tree widget is essential element of Airfoil Designer workflow. 
-      It's primary function is to display all the airfoils in current project. 
-      Secondary, it is necessary to select an airfoil in the widget to perform some operations (e.g. delete an airfoil, fit2reference or flip).
-      </p>
-      <p>Since v0.4 airfoils must have unique names as it is main link between objects.</p>
-      <p>Airfoils in Daedalus are created using 4 splines which are represented in a list below main airfoil. 
-      Although selecting any child of parent airfoil can influence other widgets and actions, program always remembers the main airfoil.
-      Airfoil Tree shows following information</p>
-      <ul>
-          <li><b>Name:</b> shows names of airfoils in the project</li>
-          <li><b>Elements:</b> shown after expanding the list. They link to each spline creating an airfoil.</li>
-          <li><b>Type:</b> is strongly connected to the splines. It tells what type of continuity between edges (or how many control points define the spline anchors)</li>
-          <li><b>Last modification:</b> shows a last modification date</li>
-          <li><b>Creation Date:</b> shows a date of airfoil creation</li>
-        </ul>
-      <img src="v0.4/assets/AirfoilDesigner/AD_AirfoilTree.png" alt="Airfoil Designer Elements" style="height: 30vh; max-width: 100%;"/>
-        
-      <h2 id="ADParamTab">Parameter Table overview</h2>
-
-      <p> Parameter table widget shows parameters of a selected airfoil. Table is divided into 4 columns:
-        <ul>
-        <li><strong>Parameter:</strong> name of the parameter</li>
-        <li><strong>Value:</strong> modifiable value of the parameter. To change the value use arrows or input new value in the input box. If value is incorrect parameter will go back to last know value.</li>
-        <li><strong>Nominal:</strong> shows the parameter value before change</li>
-        <li><strong>Unit:</strong> shows a unit of the parameter</li>
-      </ul>
-      <p>Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
-      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</p>
-      <ul>
-        <li><strong>LMB:</strong> 0.1</li>
-        <li><strong>LMB+Shift:</strong> 1.0</li>
-        <li><strong>LMB+Ctrl:</strong> 0.01</li>
-      </ul>
-      </p>
-      <img src="v0.4/assets/AirfoilDesigner/AD_ParamTable.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/><br>
-
-      <h2 id="ADParamTab">Statistics Table overview</h2>
-
-      <p>Statistics table widget shows statistics of selected airfoil. Table is divided into 4 columns:
-        <ul>
-        <li><strong>Statistic:</strong> name of the statistics</li>
-        <li><strong>Value:</strong> shows the calculated value.</li>
-        <li><strong>Nominal:</strong> shows the value before changes</li>
-        <li><strong>Unit:</strong> shows a unit of the displayed statistic</li>
-      </ul>
-      <p>More details about displayed values can be found here: <a href="#manual/airfoil-geometry/AirfoilStats">Airfoil Statistics</a></p>
-      <img src="v0.4/assets/AirfoilDesigner/AD_StatisticsTable.png" alt="Airfoil Designer Elements" style="height: 25vh; max-height: 400px;"/><br>
-
-      <h2 id="ADParamTab">Reference Widget overview</h2>
-
-      <p> Reference Widget widget allows to manage references in the project. It consists of:
-      <ul>
-        <li><strong>List:</strong> with 4 columns:
-          <ul>
-            <li><b>Name:</b> name of the reference</li>
-            <li><b>Format:</b> format of the reference e.g. XY_points or DDLS</li>
-            <li><b>Visible:</b> inside this column a checkbox appears. On check an airfoil is displayed in viewport, uncheck to hide.</li>
-          </ul></li>
-        <li><button>+</button> button to add new reference.</li>
-        <li><button>-</button> button to remove selected references. Works for multi-select.</li>
-        <li><button>Edit</button> button to scale the XY-point references.</li>
-      </ul>
-      <p>More details about references can be found here: <a href="#manual/airfoil-references">Airfoil References</a></p>
-      <img src="v0.4/assets/AirfoilDesigner/AD_ReferenceWidget.png" alt="Airfoil Designer Elements" style="height: 20vh; max-height: 400px;"/><br>
-      `
-  },
-  {
-    group: "Airfoil Designer",
     id: "airfoil-fit2ref",
     title: "Fit to references",
-    edit_date: "2.11.2026",
+    edit_date: "11.12.2026",
     body: `
-    <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
-
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
-        </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="message-stripe"></div>
-    </div>
-
-
       <p>
       This guide explains how to use <b>Fit Airfoil to Reference</b> function in the Airfoil Designer to make a Daedalus parametric airfoil follow a reference imported from <b>XY-point cloud</b>.
       </p>
@@ -1010,7 +974,8 @@ const chapters = [
         </tbody>
       </table>
 
-      <p>For implementation details, calibration examples, tests, weighting, and the optimizer's exact objective, the relevant code documentation will be created.</p>`
+      <p>For implementation details, calibration examples, tests, weighting, and the optimizer's exact objective, the relevant code documentation will be created.</p>
+      `
   },
   {
     group: "Wing Designer",
@@ -1205,5 +1170,487 @@ const chapters = [
 
         </div>
       </div>`
+  },
+  {
+    group: "Wing Designer",
+    id: "components-geometry",
+    title: "Components",
+    edit_date: "11.12.2026",
+    body: `
+    <p>
+    Components are wings assemblies. When group all surface objects in the project. 
+    From their Local-Coordinate-System a Wing and than segments are created and transformed.
+    Each component is defined by set of <i><b>wings</b></i> and <i><b>parameters</b></i>.
+    </p>   
+    
+    <h2>Operations on Components</h2>
+    <p>Wing Designer module is equipped with certain set of functions to manage the components.</p>
+
+    <h3>Component translation</h3>
+    <p>This is the basic operation to be performed in the Wing Designer.
+    It relies on three widgets. First is the <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a> which requires user to select specific component from the Tree.
+    Selecting the component triggers:</p>
+    <ul>
+      <li><a href="#manual/wing-widgets/WDParameterTable">the Parameter Table</a><span> where parameters of component can be adjusted. 
+      Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the specified row. 
+      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</span>
+      <ul>
+        <li><strong>LMB:</strong> +/- 0.1</li>
+        <li><strong>LMB+Shift:</strong> +/- 1.0</li>
+        <li><strong>LMB+Ctrl:</strong> +/- 0.01</li>
+      </ul></li>
+      <li><a href="#manual/wing-widgets/WDStatisticsTable">the Statistics Table</a><span> where appropriate statistics can be controlled.</span></li>
+      <li><a href="#manual/wing-widgets/WDViewport">3D Viewport</a><span> where the component represented as coordinate system is displayed.</span></li>
+    </ul>
+
+    <h3>Create New</h3>
+    <p>A new component with a unique name and default set of parameters is created.</p>
+
+    <h3>Duplicate</h3>
+    <p>Select a Component in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. A new component with all it's wings and segments is created with unique name and all parameters are copied.</p>
+
+    <h3>Delete</h3>
+    <p>
+    If a component is no longer required in the project it can be deleted from the project.
+    First select a component in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. Trigger <i>Delete Component</i> function.
+    </p>
+
+    <div class="message-card" purpose="info">
+      <div class="message-stripe"></div>
+
+      <div class="message-content">
+        <div class="message-icon">
+          <span>ℹ</span>
+        </div>
+
+        <div class="message-main">
+          <div class="message-heading">
+            <span class="message-label">IMPORTANT NOTICE</span>
+
+            <span class="message-status">
+              <span class="message-dot"></span>
+              LACK OF FEATURE
+            </span>
+          </div>
+
+          <h3>Lacking function</h3>
+
+          <p>
+            Daedalus program doesn't have the UNDO button yet. Really double check whether you want to remove objects from your program.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="message-stripe"></div>
+    </div>
+
+    <h3>Rename</h3>
+    <p>In Wing Designer there is no separate function for each object to rename. To change components name use <i><b>Rename Object</b></i> function. 
+    Objects must have unique names.The name will be checked and modified by internal <i>ensure_unique_name</i> process.
+    If the name is already taken by different component last modified component name will be changed and an integer will be added to its end. (e.g. Component.001)</p>
+
+    <h2 id="ComponentParameters">Parameters</h2>
+    <p><i>Parameters store the numerical values (integers or float).</i></p>
+    <p>A component object stores the parameters defining the transformation of all its wings. It has <b>3 parameters</b>:</p>
+    <table style="width: stretch;">
+      <caption>List of component parameters</caption>
+      <thead>
+        <tr>
+          <th>Parameter</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>origin X</b></td>
+          <td>Transformation of Wings' Local-Coordinate-System the World-Coordinate-System X direction</td>
+        </tr>
+        <tr>
+          <td><b>origin Y</b></td>
+          <td>Transformation of Wings' Local-Coordinate-System the World-Coordinate-System Y direction</td>
+        </tr>
+        <tr>
+          <td><b>origin Y</b></td>
+          <td>Transformation of Wings' Local-Coordinate-System the World-Coordinate-System Z direction</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="ComponentStats" >Statistics</h2>
+    <p><i>Statistics store the numerical values (integers or float).</i></p>
+    <p>A component has been equipped with <b>1 statistic</b> that can be follow through the airfoil creation. In the future more statistics will appear.</p>
+    <table>
+      <caption>List of statistics</caption>
+      <thead>
+        <tr>
+          <th>Statistic</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Wings number</b></td>
+          <td>Shows how many wings are in the component</td>
+        </tr>
+      </tbody>
+    </table>
+    `
+  },
+  {
+    group: "Wing Designer",
+    id: "wings-geometry",
+    title: "Wings",
+    edit_date: "11.12.2026",
+    body: `
+    <p>
+    Wings in Daedalus are sets of segments connected by surface. 
+    Since segment is defined by airfoil and airfoil is made out of 4 splines, a new set of four splines is created connecting anchor points. 
+    Between connecting splines a loft surface is created assuring smooth When group all surface objects in the project. 
+    Each component is defined by set of <i><b>segments</b></i> and <i><b>attributes</b></i>.
+    The outcome of the airfoil creation is Loft-Surface based, CAD ready wing, which can be controlled via set of <i><b>statistics</b></i>.</p>
+
+    <h2>Operations on Wings</h2>
+    <p>Wing Designer module is equipped with set of functions to manage the wing.</p>
+
+    <h3>Editing the shape</h3>
+    <p>Editing the shape of the wing is performed indirectly by moving the <i><b>segments</b></i> or by changing the <i><b>connection attribute</b></i>.</p>
+
+    <h3>Create New</h3>
+    <p>A new wing with a unique name and default set of parameters is added to the component.</p>
+
+    <h3>Duplicate</h3>
+    <p>Select a wing in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. A new wing with unique name is created with parameters from the selected wing.</p>
+
+    <h3>Delete</h3>
+    <p>
+    If a wing is no longer required in the project it can be deleted from the project.
+    First select a wing in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. Trigger <i>Delete Wing</i> function.
+    </p>
+
+    <div class="message-card" purpose="info">
+      <div class="message-stripe"></div>
+
+      <div class="message-content">
+        <div class="message-icon">
+          <span>ℹ</span>
+        </div>
+
+        <div class="message-main">
+          <div class="message-heading">
+            <span class="message-label">IMPORTANT NOTICE</span>
+
+            <span class="message-status">
+              <span class="message-dot"></span>
+              LACK OF FEATURE
+            </span>
+          </div>
+
+          <h3>Lacking function</h3>
+
+          <p>
+            Daedalus program doesn't have the UNDO button yet. Really double check whether you want to remove objects from your program.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="message-stripe"></div>
+    </div>
+
+    <h3>Rename</h3>
+    <p>In Wing Designer there is no separate function for each object to rename. To change wing name use <i><b>Rename Object</b></i> function. 
+    Objects must have unique names.The name will be checked and modified by internal <i>ensure_unique_name</i> process.
+    If the name is already taken by different component last modified component name will be changed and an integer will be added to its end. (e.g. Wing.001)</p>
+
+    <h2>Attributes</h2>
+    <p><i>Attributes do not hold any numerical value but rather a specific setting, key-word, or they point to specific object.</i></p>
+    <p>Wing object have <b>2 attributes</b>:</p>
+    <table>
+      <caption>List of attributes</caption>
+      <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Allowed Values</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>direction</b></td>
+          <td><b>Z+</b></td>
+          <td>Specify direction of where the wing will grow. Segments will be offset along this axis.</td>
+        </tr>
+        <tr>
+          <td><b>connection</b></td>
+          <td><b>Interpolated, Approximated</b></td>
+          <td>Specify the method of creating the connecting splines in wings. Changes the look of the Loft-Surface.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="WingStats">Statistics</h2>
+    <p><i>Statistics store the numerical values (integers or float).</i></p>
+    <p>Wing object has currently <b>3 statistics</b>.</p>
+    <table>
+      <caption>List of statistics</caption>
+      <thead>
+        <tr>
+          <th>Statistic</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Segments Number</b></td>
+          <td>Total number of segments that define the wing.</td>
+        </tr>
+        <tr>
+          <td><b>Span</b></td>
+          <td>Shows the span of the wing defined as the distance between first and last segment of the wing measured from LE.</td>
+        </tr>
+        <tr>
+          <td><b>Incline</b></td>
+          <td>An angle between the the ground surface and wing measured from LE.</td>
+        </tr>
+      </tbody>
+    </table>
+    `
+  },
+  {
+    group: "Wing Designer",
+    id: "segments-geometry",
+    title: "Segments",
+    edit_date: "11.12.2026",
+    body: `
+    <!-- Wing Workbench Section -->
+      <div class="message-card" purpose="warning">
+      <div class="message-stripe"></div>
+
+      <div class="message-content">
+        <div class="message-icon">
+          <span>⚠</span>
+        </div>
+
+        <div class="message-main">
+          <div class="message-heading">
+            <span class="message-label">DEVELOPMENT NOTICE</span>
+
+            <span class="message-status">
+              <span class="message-dot"></span>
+              WORK IN PROGRESS
+            </span>
+          </div>
+
+          <h3>This article is under development</h3>
+
+          <p>
+            This article is currently being developed and refined.
+            Some descriptions may be incomplete or subject to change.
+          </p>
+
+          <div class="message-footer">
+            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
+            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="message-stripe"></div>
+    </div>
+    <div style="display: none;">
+    <p>Daedalus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continuity between the establishing curves.</p>
+
+    <p>Each airfoil is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>. 
+    For each of four establishing splines they generate a set of points which are used as anchors and poles for the created splines. This way a curve for:</p>
+    <ul>
+      <li>Pressure Side</li>
+      <li>Suction Side</li>
+      <li>Leading Edge</li>
+      <li>Trailing Edge</li>
+    </ul>
+    <p>is created with a possibility to preserve G1 or G2 continuity between the splines.</p>
+    <p>The outcome of the airfoil creation is spline based, CAD ready airfoil, which can be controlled via set of <i><b>statistics</b></i>.</p>
+
+    <h2>Operations on Airfoils</h2>
+    <p>Airfoil Designer module is equipped with certain set of functions to manage the airfoils.</p>
+
+    <h3>Editing the shape</h3>
+    <p>This is the most important operation available to be performed in the Airfoil Designer.
+    It relies on three widgets. First is the <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a> which requires user to select specific airfoil (or airfoil's element) from the Tree.
+    Selecting the airfoil triggers:</p>
+    <ul>
+      <li><a href="#manual/airfoil-widgets/ADParameterTable">the Parameter Table</a><span> where parameters creating an airfoil can be adjusted using buttons. 
+      Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the specified row. 
+      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</span>
+      <ul>
+        <li><strong>LMB:</strong> +/- 0.1</li>
+        <li><strong>LMB+Shift:</strong> +/- 1.0</li>
+        <li><strong>LMB+Ctrl:</strong> +/- 0.01</li>
+      </ul></li>
+      <li><a href="#manual/airfoil-widgets/ADStatisticsTable">the Statistics Table</a><span> where appropriate statistics can be controlled.</span></li>
+      <li><a href="#manual/airfoil-widgets/ADViewport">2D Viewport</a><span> where an airfoil is displayed and it's shape and placement can be checked.</span></li>
+    </ul>
+
+    <h3>Create New</h3>
+    <p>A new airfoil with a unique name and default set of parameters is created.</p>
+
+    <h3>Duplicate</h3>
+    <p>Select an Airfoil in <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a>. A new airfoil with unique name is created with parameters from the selected airfoil.</p>
+
+    <h3>Delete</h3>
+    <p>
+    If a component is no longer required in the project it can be deleted from the project.
+    First select a component in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. Trigger <i>Delete Component</i> function.
+    </p>
+
+    <div class="message-card" purpose="info">
+      <div class="message-stripe"></div>
+
+      <div class="message-content">
+        <div class="message-icon">
+          <span>ℹ</span>
+        </div>
+
+        <div class="message-main">
+          <div class="message-heading">
+            <span class="message-label">IMPORTANT NOTICE</span>
+
+            <span class="message-status">
+              <span class="message-dot"></span>
+              LACK OF FEATURE
+            </span>
+          </div>
+
+          <h3>Lacking function</h3>
+
+          <p>
+            Daedalus program doesn't have the UNDO button yet. Really double check whether you want to remove objects from your program.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="message-stripe"></div>
+    </div>
+
+    <h3>Rename</h3>
+    <p>In Wing Designer there is no separate function for each object to rename. To change components name use <i><b>Rename Object</b></i> function. 
+    Objects must have unique names.The name will be checked and modified by internal <i>ensure_unique_name</i> process.
+    If the name is already taken by different component last modified component name will be changed and an integer will be added to its end. (e.g. Component.001)</p>
+
+    <h2>Changelog</h2>
+    <details>
+      <summary><b>New Airfoil definition</b></summary>
+      <p>
+        Several changes were made in the Airfoil Designer including a new airfoil definition. New airfoil definition divides the airfoil's parameters into:<br>
+          - <b>main parameters</b> - which allow to specify thickness, length and angles<br>
+          - <b>curvature parameters</b> - which refine the airfoil and control the shape of the curves
+      </p>
+    </details>
+
+    <details>
+      <summary><b>Airfoils</b></summary>
+      <p>
+        There are several operations to be performed on airfoil in v0.4 which can be:<br>
+        - Select via: <b>Airfoil Tree Widget</b><br>
+        - Modified via: <b>Edit menu</b>, <b>Parameter Table Widget</b>, <b>Tool Bar Widget</b><br>
+        - Analyzed via: <b>Statistics Table</b>
+      </p>
+    </details>
+
+    <details>
+      <summary><b>Operation changes</b></summary>
+      <p>New functions:</p>
+      <ul>
+        <li><b>Duplicate</b> selected airfoil</li>
+        <li><b>Fit to Reference</b> shows a widgets where iteratively an airfoil can be matched with a reference</li>
+      </ul>
+      <p>Removed functions:</p>
+      <ul>
+        <li><b>Airfoil description</b> option was removed and replaced with <b>Project description</b></li>
+      </ul>
+    </details>
+    </div>
+
+    <h2>Attributes</h2>
+    <p><i>Attributes do not hold any numerical value but rather a specific setting, key-word, or they point to specific object.</i></p>
+    <p>Segments have <b>1 attribute</b>:</p>
+    <table>
+      <caption>List of attributes</caption>
+      <thead>
+        <tr>
+          <th>Attribute</th>
+          <th>Allowed Values</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>airfoil</b></td>
+          <td><b>Available airfoil from Airfoil Designer</b></td>
+          <td>Specify the name of the airfoil from Airfoil Designer to define shape of the segment in the airfoil. <b>The same airfoil can be used multiple times.</b></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Parameters</h2>
+    <p><i>Parameters store the numerical values (integers or float).</i></p>
+    <pSegment object stores the parameters defining the position of the shape defining airfoil in the wing. It has <b>3 parameters</b>:</p>
+    <table style="width: stretch;">
+      <caption>List of airfoil parameters</caption>
+      <thead>
+        <tr>
+          <th>Parameter</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>position X</b></td>
+          <td>A shift of an airfoil in the Component-Coordinate-System X direction</td>
+        </tr>
+        <tr>
+          <td><b>position Y</b></td>
+          <td>A shift of an airfoil in the Component-Coordinate-System Y direction</td>
+        </tr>
+        <tr>
+          <td><b>span</b></td>
+          <td>A shift of an airfoil in the Component-Coordinate-System Z direction</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="SegmentStats" >Statistics</h2>
+    <p><i>Statistics store the numerical values (integers or float).</i></p>
+    <p>Segment object has <b>4 statistics</b>.</p>
+    <table>
+      <caption>List of statistics</caption>
+      <thead>
+        <tr>
+          <th>Statistic</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Position LE X</b></td>
+          <td>Position in X direction in the Component-Coordinate-System of furthermost point on the Leading Edge</td>
+        </tr>
+        <tr>
+          <td><b>Position LE Y</b></td>
+          <td>Position in Y direction in the Component-Coordinate-System of furthermost point on the Leading Edge</td>
+        </tr>
+        <tr>
+          <td><b>Position TE X</b></td>
+          <td>Position in X direction in the Component-Coordinate-System of furthermost point on the Trailing Edge</td>
+        </tr>
+        <tr>
+          <td><b>Position TE Y</b></td>
+          <td>Position in Y direction in the Component-Coordinate-System of furthermost point on the Trailing Edge</td>
+        </tr>
+      </tbody>
+    </table>
+    `
   },
 ];
