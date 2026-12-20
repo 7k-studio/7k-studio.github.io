@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1228.6666"
+   height="339.66666"
+   overflow="hidden"
+   version="1.1"
+   id="svg19"
+   sodipodi:docname="wing_modeling_approach_2.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs19" />
+  <sodipodi:namedview
+     id="namedview19"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.57305112"
+     inkscape:cx="590.69774"
+     inkscape:cy="238.19864"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="2552"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g19" />
+  <g
+     id="g19"
+     transform="translate(-22.166764,-22.166764)">
+    <rect
+       x="945"
+       y="260"
+       width="222"
+       height="82"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#ffdfbe"
+       id="rect2" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1010.09,310)"
+       id="text2">Airfoil</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(954.459,278)"
+       id="text3">DDLS // OBJECT</text>
+    <rect
+       x="945"
+       y="110"
+       width="222"
+       height="82"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#ffdfbe"
+       id="rect3" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1010.09,159)"
+       id="text4">Segment</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(954.459,126)"
+       id="text5">DDLS // OBJECT</text>
+    <rect
+       x="522"
+       y="112"
+       width="223"
+       height="82"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#ffdfbe"
+       id="rect5" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(607.291,162)"
+       id="text6">Wing</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(531.905,129)"
+       id="text7">DDLS // OBJECT</text>
+    <rect
+       x="75"
+       y="111"
+       width="222"
+       height="81"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#ffdfbe"
+       id="rect7" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(126.702,160)"
+       id="text8">Component</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(84.233,126)"
+       id="text9">DDLS // OBJECT</text>
+    <rect
+       x="75"
+       y="47"
+       width="151"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect9" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(130.473,87)"
+       id="text10">New</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(84.233,63)"
+       id="text11">WD // FUNCTION</text>
+    <path
+       d="M 0,-1 H 25 V 80.1894 H 8 v -2 h 16 l -1,1 V 0 l 1,1 H 0 Z m 9.33333,84.1894 -8,-4 8,-4 z"
+       transform="matrix(-1,0,0,1,76.3333,72)"
+       id="path11" />
+    <path
+       d="m 297,151 h 113.517 v 2.475 l -1,-1 h 105.85 v 2 H 408.517 V 152 l 1,1 H 297 Z m 217.034,-1.525 8,4 -8,4 z"
+       id="path12" />
+    <path
+       d="m 0,-1 h 100.958 v 3.10572 l -1.0003,-1 h 93.2913 v 2 H 98.9577 V 0 l 1,1 H 0 Z m 191.915,-0.89428 8,4 -8,4 z"
+       transform="matrix(1,0,0,-1,745,153.106)"
+       id="path13" />
+    <rect
+       x="335"
+       y="126"
+       width="151"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect13" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(391.016,166)"
+       id="text13">New</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(344.775,142)"
+       id="text14">WD // FUNCTION</text>
+    <rect
+       x="23.500099"
+       y="23.500099"
+       width="1226"
+       height="337"
+       stroke="#28526f"
+       stroke-width="2.66667"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       stroke-dasharray="10.6667, 8"
+       fill="none"
+       id="rect14" />
+    <rect
+       x="1201.5"
+       y="23.500099"
+       width="48"
+       height="337"
+       stroke="#28526f"
+       stroke-width="2.66667"
+       stroke-miterlimit="8"
+       fill="#28526f"
+       id="rect15" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="700"
+       font-size="18.6667px"
+       transform="rotate(-90,740.525,-491.525)"
+       id="text15">Wing</text>
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="700"
+       font-size="18.6667px"
+       transform="rotate(-90,714.525,-517.525)"
+       id="text16">Module</text>
+    <rect
+       x="770"
+       y="127"
+       width="151"
+       height="52"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect16" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(825.872,168)"
+       id="text17">New</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(779.631,143)"
+       id="text18">WD // FUNCTION</text>
+    <path
+       d="m 1057,192 v 63.635 h -2 V 192 Z m 3,62.301 -4,8 -4,-8 z"
+       id="path18" />
+    <text
+       font-family="Aptos, Aptos_MSFontService, sans-serif"
+       font-style="italic"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(992.345,333)"
+       id="text19">NO DETAILED CONTROL</text>
+  </g>
+</svg>

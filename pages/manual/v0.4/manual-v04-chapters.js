@@ -981,10 +981,10 @@ const chapters = [
     group: "Wing Designer",
     id: "wing-overview",
     title: "Wing Designer overview",
-    edit_date: "2.11.2026",
+    edit_date: "20.12.2026",
     body: `
-      <!-- Wing Workbench Section -->
-      <div class="message-card" purpose="warning">
+    <!-- Wing Workbench Section -->
+    <div class="message-card" purpose="warning" style="display: none;">
       <div class="message-stripe"></div>
 
       <div class="message-content">
@@ -1019,157 +1019,208 @@ const chapters = [
       <div class="message-stripe"></div>
     </div>
 
-
-      <div id="wing" class="page-section active">
-        <div id="WDoverview">
-          <p>Assemble full wings from created / established in Airfoil Designer profiles.
-          Wing designer module allows user to design, modify and export 3D wing geometries<br>
-          Wings are defined as a structures consisting of:
-            <ul>
-              <li><b>Components:</b> Primary object consists of wing (representation of e.g. Rear Wing in race car )</li>
-              <li><b>Wings:</b> Secondary object consists of segments (representation of e.g. 1st Wing of Rear Wing )</li>
-              <li><b>Segments:</b> Constructional element of the wing. Give Wing a shape (representation of e.g. Ribs inside Wing )</li>
-            </ul>
-            It is believed that with such definition it would be easier to create such airfoil and ensure clean geometry to any CFD software as well as manufacturing.
-            To Help with creation of wings, designer consists of elements such as:
-            <ul>
-              <li>Menu Bar</li>
-              <li>Viewport</li>
-              <li>Geometry storage</li>
-              <li>Parameters table</li>
-            </ul>
-          </p>
-          <img src="v0.4/assets/WingDesigner/wing_workbench.jpg" alt="Wing Workbench" style="height: 60vw; max-height: 400px;"/>
-        </div>`
+    <p>
+      Wing Designer was created to assemble full wings from created / established in Airfoil Designer profiles.
+      This module allows user to design, modify and export 3D wing geometries<br>
+      Wings are defined as a structures consisting of:
+    </p>
+    <ul>
+      <li><b>Components:</b> Primary object consists of wing (representation of e.g. Rear Wing in race car )</li>
+      <li><b>Wings:</b> Secondary object consists of segments (representation of e.g. 1st Wing of Rear Wing )</li>
+      <li><b>Segments:</b> Constructional element of the wing. Give Wing a shape (representation of e.g. Ribs inside Wing )</li>
+    </ul>
+    <img src="v0.4/assets/WingDesigner/wing_workbench.png" alt="Wing Workbench" style="width: 100%;"/>
+    <h2>Workflow for creating the wings</h2>
+    <p>
+      There are two ways to create the Wings in Daedalus program.
+    </p>
+    <h3>1. From Airfoil Designer</h3>
+    <img src="v0.4/assets/WingDesigner/wing_modeling_approach_1.svg" alt="Wing Workbench" style="width: 100%;"/>
+    <p>Starting from Airfoil Designer</p>
+    <ol>
+      <li>Start from Airfoil Designer</li>
+      <li>Create new Airfoil object or append an airfoil</li>
+      <li>In Airfoil Designer <b>general and detail parameters</b> of an airfoil can be accessed.</li>
+      <li>Move to Wing Designer module once Airfoil satisfies your needs</li>
+      <li>Create new Component (if none are available)</li>
+      <li>Create new Wing (if none are available)</li>
+      <li>Create new Segment (if none are available)</li>
+      <li>Link Segment airfoil to airfoil created in Airfoil Designer module. Airfoils are matched by their names.</li>
+      <li>Adjust parameters create or duplicate segments and wings to finalize the design. To access detailed airfoil's parameter move back to Airfoil Module</li>
+    </ol>
+    <h3>2. From Wing Designer</h3>
+    <img src="v0.4/assets/WingDesigner/wing_modeling_approach_2.svg" alt="Wing Workbench" style="width: 100%;"/>
+    <p>Using only the Wing Designer</p>
+    <ol>
+      <li>Start from Wing Designer</li>
+      <li>Create new Component (if none are available)</li>
+      <li>Create new Wing (if none are available)</li>
+      <li>Create new Segment (if none are available)</li>
+      <li>New Segments automatically creates new airfoil. This airfoil has default parameters. They can be changed by clicking on Airfoil in Object Tree but <b>only on the general level</b>.</li>
+      <li>Adjust parameters create or duplicate segments and wings to finalize the design. To access detailed airfoil's parameter move back to Airfoil Module</li>
+    </ol>
+      `
   },
   {
     group: "Wing Designer",
     id: "wing-widgets",
     title: "Widgets overview",
-    edit_date: "2.11.2026",
+    edit_date: "20.12.2026",
     body: `
-    <div class="message-card" purpose="warning">
-      <div class="message-stripe"></div>
+      <h2>Menu Bar overview</h2>
+      <h3>File menu</h3>
+      <p>See the <a href="#manual/program-overview/FileMenu">File menu details</a>.</p>
+      <h3>Edit menu</h3>
+      <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
+      <ul>
+        <li><b>Rename Object:</b></li>
+        <li><b>Add Component:</b> Add a new component to your project.</li>
+        <li><b>Duplicate Component:</b> Copies selected component.</li>
+        <li><b>Delete Component:</b> deletes selected component from a project.</li>
+        <li><b>Add Wing:</b> adds new wing under selected component</li>
+        <li><b>Duplicate Wing:</b> Copies selected wing.</li>
+        <li><b>Delete Wing:</b> deletes selected wing from a component</li>
+        <li><b>Add Segment:</b> adds a new segment to selected wing</li>
+        <li><b>Duplicate Segment:</b> Copies selected segment.</li>
+        <li><b>Delete Segment:</b> removes selected segment from wing</li>
+      </ul>
 
-      <div class="message-content">
-        <div class="message-icon">
-          <span>⚠</span>
+      <h3>View menu</h3>
+      <p>Allows user to select preset view direction</p>
+        <ul>
+          <li><b>X+:</b> X axis points at the camera</li>
+          <li><b>Y+:</b> Y axis points at the camera</li>
+          <li><b>Z+:</b> Z axis points at the camera</li>
+          <li><b>X-:</b> X axis points away from the camera</li>
+          <li><b>Y-:</b> Y axis points away from the camera</li>
+          <li><b>Z-:</b> Z axis points away from the camera</li>
+        </ul>
+      
+      <h3>Window menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/WindowMenu">Window menu details</a>.</p>
+
+      <h3>Module menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ModuleMenu">Module menu details</a>.</p>
+
+      <h3>Program menu</h3>
+      <p>See the <a href="#manual/program-common-widgets/ProgramMenu">Program menu details</a>.</p>
+
+      <h2>Tool Bar</h2>
+      <p>As an addition to the Common Toolbar, each module is equipped with it's own set of tools. 
+        For Wing Designer following tools were exposed.</p>
+      <div style="display: flex; justify-content: space-evenly;">
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AddComponent.svg" height="48px">
+          <span>Add Component</span>
         </div>
-
-        <div class="message-main">
-          <div class="message-heading">
-            <span class="message-label">DEVELOPMENT NOTICE</span>
-
-            <span class="message-status">
-              <span class="message-dot"></span>
-              WORK IN PROGRESS
-            </span>
-          </div>
-
-          <h3>This article is under development</h3>
-
-          <p>
-            This article is currently being developed and refined.
-            Some descriptions may be incomplete or subject to change.
-          </p>
-
-          <div class="message-footer">
-            <span class="message-code">ARTICLE // MODULE / AIRFOIL</span>
-            <span class="message-meta">STATUS: IN DEVELOPMENT</span>
-          </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/DeleteComponent.svg" height="48px">
+          <span>Delete Component</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AddWing.svg" height="48px">
+          <span>Add Wing</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/DeleteWing.svg" height="48px">
+          <span>Delete Wing</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/AddSegment.svg" height="48px">
+          <span>Add Segment</span>
+        </div>
+        <div style="display: grid; justify-items: center; background-color: var(--soft); padding: 8px; border-radius: 8px;">
+          <img src="v0.4/assets/IconPack/Classic/DeleteSegment.svg" height="48px">
+          <span>Delete Segment</span>
         </div>
       </div>
-
-      <div class="message-stripe"></div>
-    </div>
-
-
-        <div id="WDMenuBar">
-          <h2>Menu Bar overview</h2>
-          <h3>File menu</h3>
-          See the <a href="#manual/program-overview/FileMenu">File menu details</a>.
-          <h3>Edit menu</h3>
-          <p>Allows user to interact with Airfoil Designer. Contains basic functionality required to create, recreate, modify, reload airfoils</p>
-          <ul>
-              <li><b>Add Component:</b> Add a new component to your project.</li>
-              <li><b>Delete Component:</b> deletes selected component from a project.</li>
-              <li><b>Add Wing:</b> adds new wing under selected component</li>
-              <li><b>Delete Wing:</b> deletes selected wing from a component</li>
-              <li><b>Add Segment:</b> adds a new segment to selected wing</li>
-              <li><b>Delete Segment:</b> removes selected segment from wing</li>
-          </ul>
-
-          <h3>View menu</h3>
-          <p>Allows user to select preset view direction</p>
-            <ul>
-              <li><b>X+:</b> X axis points at the camera</li>
-              <li><b>Y+:</b> Y axis points at the camera</li>
-              <li><b>Z+:</b> Z axis points at the camera</li>
-              <li><b>X-:</b> X axis points away from the camera</li>
-              <li><b>Y-:</b> Y axis points away from the camera</li>
-              <li><b>Z-:</b> Z axis points away from the camera</li>
-            </ul>
-          
-          <h3>Module menu</h3>
-          Allows user to change module menu. Available modules are:
-          <a href="#manual/airfoil-overview" class="button-link">Airfoil Designer</a>
-
-          <h3>Program menu</h3>
-          See the <a href="#manual/program-overview/ProgramMenu">Program menu details</a>.
-
-        </div>
+      
+      <h2>Viewport overview</h2>
+      <p>Wing Designer is equipped with OpenGL 3D viewport. It is partially interactive and is mostly used to display the geometry being created.</p>
+      <h3>Navigation</h3>
+      <table style="width: stretch;">
+        <caption>List of navigation options in 3D viewport</caption>
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Key</th>
+            <th>Trigger</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rotate</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Press&Hold</td>
+          </tr>
+          <tr>
+            <td>Translate</td>
+            <td>Middle Mouse Button + Ctrl (MMB + Ctrl)</td>
+            <td>Press&Hold</td>
+          </tr>
+          <tr>
+            <td>Zoom in/out</td>
+            <td>Middle Mouse Button (MMB)</td>
+            <td>Scroll up/down</td>
+          </tr>
+        </tbody>
+      </table>
         
-        <div id="WDViewport">
-          <h2>Viewport overview</h2>
-          <p>Wing Designer is equipped with OpenGL 3D viewport. To navigate in viewport use mouse:</p>
-            <ul>
-              <li><b>Left Mouse Button LMB:</b> rotate viewport along center</li>
-              <li><b>Middle Mouse Button MMB:</b> translate viewport</li>
-              <li><b>Right Mouse Button</b> or <b>Mouse Wheel:</b> zoom in and out</li>
-            </ul>
-          <p>Viewport displays certain objects: </p>
-          <ul>
-              <li><b>Grid:</b> displays a net to visualize a dimensions and help to navigate</li>
-              <li><b>Control points:</b> visualize a uv grid which defines a surface</li>
-              <li><b>Construction:</b> show a connection between control points</li>
-              <li><b>Wireframe:</b> show a spline shape created from control points</li>
-              <li><b>Surface:</b> representation of wing skin geometry</li>
-            </ul>
-          <img src="v0.4/assets/WingDesigner/WD_Viewport.jpg" alt="Wing Designer Elements" style="height: 45vh; max-height: 400px;"/>
-        </div>
+      <h3>Elements</h3>
+      <p>Viewport displays certain objects: </p>
+      <ul>
+        <li><b>Wireframe:</b> shows a shape of an airfoil. Consists of four splines created from control points</li>
+        <li><b>Control points:</b> visualization of points defining splines, each color represents different spline Control Point.</li>
+        <li><b>Construction:</b> shows a connection between control points</li>
+        <li><b>Grid:</b> displays a net in the background to help visualize dimensions and to navigate</li>
+        <li><b>Ruler:</b> shows a dimensions that grid represents, at the same time show a project unit</li>    
+      </ul>
+      <img src="v0.4/assets/WingDesigner/WD_Viewport.jpg" alt="Wing Designer Elements" style="width: 100%;"/>
         
-        <div id="WDStorage">
-          <h2>Wing Storage overview</h2>
-          <p>Wing storage widget display all the elements in current project. To perform some operations (e.g. delete a segment) it is necessary to select one element in the widget. 
-          </p>
-          <ul>
-              <li><b>Name:</b> show an element name for representation</li>
-            </ul>
-          <img src="v0.4/assets/WingDesigner/WD_Storage.jpg" alt="Wing Designer Storage" style="height: 37vh; max-height: 400px;"/>
-        </div>
-        
-        <div id="ADParamTab">
-          <h2>Parameter Table overview</h2>
+      <h2 id="ObjectTree">Object Tree</h2>
+      <p>
+      Wing storage widget display all the Wing Designer objects in current project. 
+      To perform some operations (e.g. delete a segment) it is necessary to select one element in the widget. 
+      Object Tree displays following elements:
+      </p>
+      <ul>
+        <li><b>Name:</b> unique object name</li>
+        <li><b>Last Modification:</b> last edit date</li>
+        <li><b>Creation Date:</b> date of when object was first created</li>
+      </ul>
+      <img src="v0.4/assets/WingDesigner/WD_Storage.jpg" alt="Wing Designer Storage" style="height: 37vh; max-height: 400px;"/>
 
-          <p> Parameter table widget shows parameters of a selected in Wing Storage Widget element (component/wing/segment). Table is divided into 4 columns:
-            <ul>
-            <li><strong>Parameter:</strong> name of the parameter</li>
-            <li><strong>Value:</strong> modifiable value of the parameter. To change the value use arrows or input new value in the input box. If value is incorrect parameter will go back to last know value.</li>
-            <li><strong>Nominal:</strong> shows the parameter value before change</li>
-            <li><strong>Unit:</strong> shows a unit of the parameter</li>
-          </ul>
-          Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
-          It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:
-          <ul>
-            <li><strong>LMB:</strong> 0.1</li>
-            <li><strong>LMB+Shift:</strong> 1.0</li>
-            <li><strong>LMB+Ctrl:</strong> 0.01</li>
-          </ul>
-          </p>
-          <img src="v0.4/assets/WingDesigner/WD_ParamTable.jpg" alt="Wing Designer Parameter Table" style="height: 45vh; max-height: 400px;"/><br>
+      <h2 id="WDParamTab">Parameter Table overview</h2>
+      <p> Parameter table widget shows parameters of a selected airfoil. Table is divided into 4 columns:
+        <ul>
+        <li><strong>Parameter:</strong> name of the parameter</li>
+        <li><strong>Value:</strong> modifiable value of the parameter. To change the value use arrows or input new value in the input box. If value is incorrect parameter will go back to last know value.</li>
+        <li><strong>Nominal:</strong> shows the parameter value before change</li>
+        <li><strong>Unit:</strong> shows a unit of the parameter</li>
+      </ul>
+      <p>Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the same row.
+      It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</p>
+      <ul>
+        <li><strong>LMB:</strong> 0.1</li>
+        <li><strong>LMB+Shift:</strong> 1.0</li>
+        <li><strong>LMB+Ctrl:</strong> 0.01</li>
+      </ul>
+      </p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_ParamTable.png" alt="Airfoil Designer Elements" style="height: 45vh; max-height: 400px;"/><br>
 
-        </div>
-      </div>`
+      <h2 id="WDParamTab">Statistics Table overview</h2>
+
+      <p>Statistics table widget shows statistics of selected airfoil. Table is divided into 4 columns:
+        <ul>
+        <li><strong>Statistic:</strong> name of the statistics</li>
+        <li><strong>Value:</strong> shows the calculated value.</li>
+        <li><strong>Nominal:</strong> shows the value before changes</li>
+        <li><strong>Unit:</strong> shows a unit of the displayed statistic</li>
+      </ul>
+      <p>More details about displayed values can be found here: <a href="#manual/airfoil-geometry/AirfoilStats">Airfoil Statistics</a></p>
+      <img src="v0.4/assets/AirfoilDesigner/AD_StatisticsTable.png" alt="Airfoil Designer Elements" style="height: 25vh; max-height: 400px;"/><br>
+
+    `
   },
   {
     group: "Wing Designer",
@@ -1421,10 +1472,10 @@ const chapters = [
     group: "Wing Designer",
     id: "segments-geometry",
     title: "Segments",
-    edit_date: "11.12.2026",
+    edit_date: "20.12.2026",
     body: `
     <!-- Wing Workbench Section -->
-      <div class="message-card" purpose="warning">
+      <div class="message-card" purpose="warning" style="display: none;">
       <div class="message-stripe"></div>
 
       <div class="message-content">
@@ -1458,29 +1509,21 @@ const chapters = [
 
       <div class="message-stripe"></div>
     </div>
-    <div style="display: none;">
-    <p>Daedalus first and foremost goal is to help to create detailed, high quality, parametric airfoils with preserved continuity between the establishing curves.</p>
 
-    <p>Each airfoil is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>. 
-    For each of four establishing splines they generate a set of points which are used as anchors and poles for the created splines. This way a curve for:</p>
+    <p>
+    Segments are elements of the wing that creates the wing shape (like a ribs) and are anchor for airfoils created in Airfoil Designer. 
+    Each segment is defined by set of <i><b>parameters</b></i> and <i><b>attributes</b></i>.
+    </p>
+
+    <h2>Operations on Segments</h2>
+    <p>Wing Designer module is equipped with certain set of functions to manage the segments.</p>
+
+    <h3>Transformation</h3>
+    <p>
+    It relies on three widgets. First is the <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a> which requires user to select specific segment from the Tree.
+    Selecting the segment triggers:</p>
     <ul>
-      <li>Pressure Side</li>
-      <li>Suction Side</li>
-      <li>Leading Edge</li>
-      <li>Trailing Edge</li>
-    </ul>
-    <p>is created with a possibility to preserve G1 or G2 continuity between the splines.</p>
-    <p>The outcome of the airfoil creation is spline based, CAD ready airfoil, which can be controlled via set of <i><b>statistics</b></i>.</p>
-
-    <h2>Operations on Airfoils</h2>
-    <p>Airfoil Designer module is equipped with certain set of functions to manage the airfoils.</p>
-
-    <h3>Editing the shape</h3>
-    <p>This is the most important operation available to be performed in the Airfoil Designer.
-    It relies on three widgets. First is the <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a> which requires user to select specific airfoil (or airfoil's element) from the Tree.
-    Selecting the airfoil triggers:</p>
-    <ul>
-      <li><a href="#manual/airfoil-widgets/ADParameterTable">the Parameter Table</a><span> where parameters creating an airfoil can be adjusted using buttons. 
+      <li><a href="#manual/wing-widgets/WDParameterTable">the Parameter Table</a><span> where parameters creating an airfoil can be adjusted using buttons. 
       Use arrow up <button>⯅</button> to increase value and arrow down <button>⯆</button> to decrease value of parameter in the specified row. 
       It is possible to change the increasement/decreasement value by holding keyboard keys while clicking on Left Mouse Button. Allowed modifiers are:</span>
       <ul>
@@ -1488,20 +1531,20 @@ const chapters = [
         <li><strong>LMB+Shift:</strong> +/- 1.0</li>
         <li><strong>LMB+Ctrl:</strong> +/- 0.01</li>
       </ul></li>
-      <li><a href="#manual/airfoil-widgets/ADStatisticsTable">the Statistics Table</a><span> where appropriate statistics can be controlled.</span></li>
-      <li><a href="#manual/airfoil-widgets/ADViewport">2D Viewport</a><span> where an airfoil is displayed and it's shape and placement can be checked.</span></li>
+      <li><a href="#manual/wing-widgets/WDStatisticsTable">the Statistics Table</a><span> where appropriate statistics can be controlled.</span></li>
+      <li><a href="#manual/wing-widgets/WDViewport">3D Viewport</a><span> where a segment is displayed and it's shape and placement can be checked.</span></li>
     </ul>
 
-    <h3>Create New</h3>
-    <p>A new airfoil with a unique name and default set of parameters is created.</p>
+    <h3>Add Segment</h3>
+    <p>A new segment with a unique name and default set of parameters is created.</p>
 
     <h3>Duplicate</h3>
-    <p>Select an Airfoil in <a href="#manual/airfoil-widgets/ADAirfoilTree">Airfoil Tree</a>. A new airfoil with unique name is created with parameters from the selected airfoil.</p>
+    <p>Select a segment in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. A new segment with unique name is created with parameters from the selected segment.</p>
 
     <h3>Delete</h3>
     <p>
-    If a component is no longer required in the project it can be deleted from the project.
-    First select a component in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. Trigger <i>Delete Component</i> function.
+    If a segment is no longer required in the project it can be deleted from the project.
+    First select a segment in <a href="#manual/wing-widgets/WDObjectTree">Object Tree</a>. Trigger <i>Delete Segment</i> function.
     </p>
 
     <div class="message-card" purpose="info">
@@ -1535,43 +1578,9 @@ const chapters = [
     </div>
 
     <h3>Rename</h3>
-    <p>In Wing Designer there is no separate function for each object to rename. To change components name use <i><b>Rename Object</b></i> function. 
+    <p>In Wing Designer there is no separate function for each object to rename. To change segment's name use <i><b>Rename Object</b></i> function. 
     Objects must have unique names.The name will be checked and modified by internal <i>ensure_unique_name</i> process.
-    If the name is already taken by different component last modified component name will be changed and an integer will be added to its end. (e.g. Component.001)</p>
-
-    <h2>Changelog</h2>
-    <details>
-      <summary><b>New Airfoil definition</b></summary>
-      <p>
-        Several changes were made in the Airfoil Designer including a new airfoil definition. New airfoil definition divides the airfoil's parameters into:<br>
-          - <b>main parameters</b> - which allow to specify thickness, length and angles<br>
-          - <b>curvature parameters</b> - which refine the airfoil and control the shape of the curves
-      </p>
-    </details>
-
-    <details>
-      <summary><b>Airfoils</b></summary>
-      <p>
-        There are several operations to be performed on airfoil in v0.4 which can be:<br>
-        - Select via: <b>Airfoil Tree Widget</b><br>
-        - Modified via: <b>Edit menu</b>, <b>Parameter Table Widget</b>, <b>Tool Bar Widget</b><br>
-        - Analyzed via: <b>Statistics Table</b>
-      </p>
-    </details>
-
-    <details>
-      <summary><b>Operation changes</b></summary>
-      <p>New functions:</p>
-      <ul>
-        <li><b>Duplicate</b> selected airfoil</li>
-        <li><b>Fit to Reference</b> shows a widgets where iteratively an airfoil can be matched with a reference</li>
-      </ul>
-      <p>Removed functions:</p>
-      <ul>
-        <li><b>Airfoil description</b> option was removed and replaced with <b>Project description</b></li>
-      </ul>
-    </details>
-    </div>
+    If the name is already taken by different segment last modified component name will be changed and an integer will be added to its end. (e.g. Component.001)</p>
 
     <h2>Attributes</h2>
     <p><i>Attributes do not hold any numerical value but rather a specific setting, key-word, or they point to specific object.</i></p>
@@ -1651,6 +1660,21 @@ const chapters = [
         </tr>
       </tbody>
     </table>
+
+    <h2>Changelog</h2>
+    <details>
+      <summary><b>New way of assigning airfoils to segment</b></summary>
+      <p>
+        From v0.4 to assign the Airfoil to segment simply search it in the dropdown list in the segment attribute.
+      </p>
+    </details>
+
+    <details>
+      <summary><b>Airfoils</b></summary>
+      <p>
+        Airfoils and Segments are not the same, but Wing module allows to modify the general airfoil attributes.
+      </p>
+    </details>
     `
   },
 ];

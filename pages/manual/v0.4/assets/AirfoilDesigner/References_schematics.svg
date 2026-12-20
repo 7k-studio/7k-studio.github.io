@@ -1,1 +1,364 @@
-<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="hidden"><g><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/><rect x="935" y="564" width="189" height="38" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#CCCCCC"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(1003.23 592)">.dxf</text><rect x="935" y="505" width="189" height="38" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#CCCCCC"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(970.316 532)">.</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(983.482 532)">arf.ddls</text><path d="M912 523 928.059 523 928.059 525 912 525ZM926.726 520 934.726 524 926.726 528Z"/><path d="M912.007 582 928.066 582.107 928.053 584.107 911.993 584ZM926.753 579.098 934.726 583.151 926.7 587.098Z"/><path d="M0-1 46.7671-1 46.7671 61.9168 45.7671 60.9168 84.8676 60.9168 84.8676 62.9168 44.7671 62.9168 44.7671 0 45.7671 1 0 1ZM83.5343 57.9168 91.5343 61.9168 83.5343 65.9168Z" transform="matrix(1 0 0 -1 329 618.917)"/><path d="M0.00751587-0.999972 84.8753-0.362098 84.8603 1.63785-0.00751587 0.999972ZM83.5646-3.37203 91.5343 0.687979 83.5044 4.62774Z" transform="matrix(1 0 0 -1 329 557.688)"/><path d="M329 496 375.767 496 375.767 556.231 374.767 555.231 413.868 555.231 413.868 557.231 373.767 557.231 373.767 497 374.767 498 329 498ZM412.534 552.231 420.534 556.231 412.534 560.231Z"/><rect x="140" y="472" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(214.514 512)">New</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(149.376 488)">AD // FUNCTION</text><rect x="420" y="516" width="223" height="81" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#FFDFBE"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(485.522 565)">Airfoil</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(429.886 533)">DDLS // OBJECT</text><rect x="140" y="532" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(194.764 572)">Append</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(149.376 550)">AD // FUNCTION</text><rect x="140" y="593" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(175.014 633)">Duplicate</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(149.376 609)">AD // FUNCTION</text><rect x="723" y="498" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(791.53 539)">Save</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(732.975 515)">AD // FUNCTION</text><rect x="723" y="558" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(778.363 598)">Export</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(732.975 573)">AD // FUNCTION</text><path d="M0-1 41.2253-1 41.2253 32.7275 40.2253 31.7275 73.7839 31.7275 73.7839 33.7275 39.2253 33.7275 39.2253 0 40.2253 1 0 1ZM72.4506 28.7275 80.4506 32.7275 72.4506 36.7275Z" transform="matrix(1 0 0 -1 643 556.727)"/><path d="M643 556 684.225 556 684.225 583.593 683.225 582.593 716.784 582.593 716.784 584.593 682.225 584.593 682.225 557 683.225 558 643 558ZM715.451 579.593 723.451 583.593 715.451 587.593Z"/><rect x="420" y="118" width="223" height="81" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#E8F0F5"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(472.355 167)">Reference</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(429.886 133)">DDLS //</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(483.22 133)">REFERENCE</text><rect x="128" y="103" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(202.514 143)">Add</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(137.376 118)">AD // FUNCTION</text><rect x="128" y="162" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(195.93 202)">Edit</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(137.376 177)">AD // FUNCTION</text><path d="M317 127 369.767 127 369.767 158.364 368.767 157.364 413.868 157.364 413.868 159.364 367.767 159.364 367.767 128 368.767 129 317 129ZM412.534 154.364 420.534 158.364 412.534 162.364Z"/><path d="M0-1 52.7671-1 52.7671 28.7117 51.7671 27.7117 96.8676 27.7117 96.8676 29.7117 50.7671 29.7117 50.7671 0 51.7671 1 0 1ZM95.5343 24.7117 103.534 28.7117 95.5343 32.7117Z" transform="matrix(1 0 0 -1 317 186.712)"/><rect x="723" y="133" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(778.363 174)">Remove</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(732.975 149)">AD // FUNCTION</text><path d="M643 157 684.225 157 684.225 158.181 683.225 157.181 716.784 157.181 716.784 159.181 682.225 159.181 682.225 158 683.225 159 643 159ZM715.451 154.181 723.451 158.181 715.451 162.181Z"/><rect x="437" y="323" width="189" height="51" stroke="#042433" stroke-width="2" stroke-miterlimit="8" fill="#C0D6E2"/><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="24" transform="translate(465.772 363)">Fit to Ref</text><text font-family="Consolas,Consolas_MSFontService,sans-serif" font-weight="400" font-size="12" transform="translate(446.717 339)">AD // FUNCTION</text><path d="M533 380.667 533 511.147 531 511.147 531 380.667ZM528 382 532 374 536 382ZM536 509.814 532 517.814 528 509.814Z"/><path d="M533 199 533 315.876 531 315.876 531 199ZM536 314.542 532 322.542 528 314.542Z"/></g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="998"
+   height="543"
+   overflow="hidden"
+   version="1.1"
+   id="svg31"
+   sodipodi:docname="References_schematics.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs31" />
+  <sodipodi:namedview
+     id="namedview31"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.57305112"
+     inkscape:cx="815.80854"
+     inkscape:cy="210.27792"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="2552"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g31" />
+  <g
+     id="g31"
+     transform="translate(-127,-102)">
+    <rect
+       x="935"
+       y="564"
+       width="189"
+       height="38"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#cccccc"
+       id="rect2" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(1003.23,592)"
+       id="text2">.dxf</text>
+    <rect
+       x="935"
+       y="505"
+       width="189"
+       height="38"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#cccccc"
+       id="rect3" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(970.316,532)"
+       id="text3">.</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(983.482,532)"
+       id="text4">arf.ddls</text>
+    <path
+       d="m 912,523 h 16.059 v 2 H 912 Z m 14.726,-3 8,4 -8,4 z"
+       id="path4" />
+    <path
+       d="m 912.007,582 16.059,0.107 -0.013,2 -16.06,-0.107 z m 14.746,-2.902 7.973,4.053 -8.026,3.947 z"
+       id="path5" />
+    <path
+       d="m 0,-1 h 46.7671 v 62.9168 l -1,-1 h 39.1005 v 2 H 44.7671 V 0 l 1,1 H 0 Z m 83.5343,58.9168 8,4 -8,4 z"
+       transform="matrix(1,0,0,-1,329,618.917)"
+       id="path6" />
+    <path
+       d="M 0.00751587,-0.999972 84.8753,-0.362098 84.8603,1.63785 -0.00751587,0.999972 Z M 83.5646,-3.37203 91.5343,0.687979 83.5044,4.62774 Z"
+       transform="matrix(1,0,0,-1,329,557.688)"
+       id="path7" />
+    <path
+       d="m 329,496 h 46.767 v 60.231 l -1,-1 h 39.101 v 2 H 373.767 V 497 l 1,1 H 329 Z m 83.534,56.231 8,4 -8,4 z"
+       id="path8" />
+    <rect
+       x="140"
+       y="472"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect8" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(214.514,512)"
+       id="text8">New</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(149.376,488)"
+       id="text9">AD // FUNCTION</text>
+    <rect
+       x="420"
+       y="516"
+       width="223"
+       height="81"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#ffdfbe"
+       id="rect9" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(485.522,565)"
+       id="text10">Airfoil</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(429.886,533)"
+       id="text11">DDLS // OBJECT</text>
+    <rect
+       x="140"
+       y="532"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect11" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(194.764,572)"
+       id="text12">Append</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(149.376,550)"
+       id="text13">AD // FUNCTION</text>
+    <rect
+       x="140"
+       y="593"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect13" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(175.014,633)"
+       id="text14">Duplicate</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(149.376,609)"
+       id="text15">AD // FUNCTION</text>
+    <rect
+       x="723"
+       y="498"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect15" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(791.53,539)"
+       id="text16">Save</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(732.975,515)"
+       id="text17">AD // FUNCTION</text>
+    <rect
+       x="723"
+       y="558"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect17" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(778.363,598)"
+       id="text18">Export</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(732.975,573)"
+       id="text19">AD // FUNCTION</text>
+    <path
+       d="m 0,-1 h 41.2253 v 33.7275 l -1,-1 h 33.5586 v 2 H 39.2253 V 0 l 1,1 H 0 Z m 72.4506,29.7275 8,4 -8,4 z"
+       transform="matrix(1,0,0,-1,643,556.727)"
+       id="path19" />
+    <path
+       d="m 643,556 h 41.225 v 27.593 l -1,-1 h 33.559 v 2 H 682.225 V 557 l 1,1 H 643 Z m 72.451,23.593 8,4 -8,4 z"
+       id="path20" />
+    <rect
+       x="420"
+       y="118"
+       width="223"
+       height="81"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#e8f0f5"
+       id="rect20" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(472.355,167)"
+       id="text20">Reference</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(429.886,133)"
+       id="text21">DDLS //</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(483.22,133)"
+       id="text22">REFERENCE</text>
+    <rect
+       x="128"
+       y="103"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect22" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(202.514,143)"
+       id="text23">Add</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(137.376,118)"
+       id="text24">AD // FUNCTION</text>
+    <rect
+       x="128"
+       y="162"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect24" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(195.93,202)"
+       id="text25">Edit</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(137.376,177)"
+       id="text26">AD // FUNCTION</text>
+    <path
+       d="m 317,127 h 52.767 v 31.364 l -1,-1 h 45.101 v 2 H 367.767 V 128 l 1,1 H 317 Z m 95.534,27.364 8,4 -8,4 z"
+       id="path26" />
+    <path
+       d="m 0,-1 h 52.7671 v 29.7117 l -1,-1 h 45.1005 v 2 H 50.7671 V 0 l 1,1 H 0 Z m 95.5343,25.7117 7.9997,4 -7.9997,4 z"
+       transform="matrix(1,0,0,-1,317,186.712)"
+       id="path27" />
+    <rect
+       x="723"
+       y="133"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect27" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(778.363,174)"
+       id="text27">Remove</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(732.975,149)"
+       id="text28">AD // FUNCTION</text>
+    <path
+       d="m 643,157 h 41.225 v 1.181 l -1,-1 h 33.559 v 2 H 682.225 V 158 l 1,1 H 643 Z m 72.451,-2.819 8,4 -8,4 z"
+       id="path28" />
+    <rect
+       x="437"
+       y="323"
+       width="189"
+       height="51"
+       stroke="#042433"
+       stroke-width="2"
+       stroke-miterlimit="8"
+       fill="#c0d6e2"
+       id="rect28" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="24px"
+       transform="translate(465.772,363)"
+       id="text29">Fit to Ref</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12px"
+       transform="translate(446.717,339)"
+       id="text30">AD // FUNCTION</text>
+    <path
+       d="m 533,380.667 v 130.48 h -2 v -130.48 z m -5,1.333 4,-8 4,8 z m 8,127.814 -4,8 -4,-8 z"
+       id="path30" />
+    <path
+       d="m 533,199 v 116.876 h -2 V 199 Z m 3,115.542 -4,8 -4,-8 z"
+       id="path31" />
+  </g>
+</svg>
